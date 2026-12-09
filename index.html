@@ -2,477 +2,396 @@
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#10152f">
-<title>NAJIYA ROYAL TENT HOUSE</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALAM ROYAL EVENTS</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}
-:root{
- --navy:#10152f;--blue:#202c5c;--purple:#54266f;
- --gold:#f2c96d;--gold2:#d9a83e;--bg:#f5f4fa;
- --ink:#20243a;--muted:#70778b
+:root{--bg:#080808;--card:#171717;--gold:#d8b36a;--white:#f8f5ef;--muted:#aaa}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:92%;max-width:1160px;margin:auto}
+.gold{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#111;padding:13px 24px;border:1px solid var(--gold);font-weight:bold;cursor:pointer}
+.btn:hover{background:transparent;color:var(--gold)}
+.btn-outline{background:transparent;color:var(--gold)}
+.topbar{text-align:center;background:#151515;padding:8px;color:var(--gold);font-size:11px;letter-spacing:2px}
+header{position:sticky;top:0;z-index:20;background:#090909;border-bottom:1px solid #393020}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+.logo{font:700 27px 'Cormorant Garamond',serif;color:var(--gold);letter-spacing:2px}
+.logo small{display:block;text-align:center;font:10px 'DM Sans';letter-spacing:5px;color:#ddd}
+.nav-links{display:flex;gap:24px}
+.nav-links a{font-size:13px;color:#ddd}
+.nav-links a:hover{color:var(--gold)}
+.menu-btn{display:none;background:none;border:1px solid var(--gold);color:var(--gold);padding:6px 12px;font-size:21px}
+.hero{min-height:620px;display:flex;align-items:center;background:linear-gradient(90deg,#000e,#0008),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{padding:85px 0;max-width:700px}
+.eyebrow{color:var(--gold);letter-spacing:5px;font-size:12px}
+.hero h1{font:700 clamp(48px,8vw,82px)/1.02 'Cormorant Garamond',serif;margin:20px 0}
+.hero p{color:#ddd;margin-bottom:25px;max-width:560px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.section{padding:85px 0}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title span{color:var(--gold);letter-spacing:4px;font-size:12px}
+.section-title h2{font:600 clamp(34px,5vw,48px) 'Cormorant Garamond',serif;margin-top:8px}
+.section-title p{color:var(--muted);margin-top:8px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about-image img{width:100%;height:420px;object-fit:cover;border:1px solid var(--gold);padding:7px}
+.about-text h2{font:600 43px 'Cormorant Garamond',serif;margin:12px 0}
+.about-text p{color:var(--muted);margin-bottom:15px}
+.services{background:#111}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service-card{background:var(--card);border:1px solid #302a20;overflow:hidden;transition:.3s}
+.service-card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.service-card img{width:100%;height:220px;object-fit:cover}
+.service-card div{padding:20px}
+.service-card h3{font:600 25px 'Cormorant Garamond',serif;color:var(--gold);margin-bottom:7px}
+.service-card p{color:var(--muted);font-size:13px}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.feature{background:#151515;border:1px solid #393020;padding:25px 10px;text-align:center}
+.feature .symbol{font-size:30px;color:var(--gold)}
+.feature h3{font:23px 'Cormorant Garamond',serif;color:var(--gold);margin:8px}
+.feature p{font-size:12px;color:var(--muted)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery-grid img{width:100%;height:250px;object-fit:cover;border:1px solid #453721}
+.booking{background:#111}
+.booking-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;background:#151515;border:1px solid #42331e;padding:30px}
+.booking-info h3{font:600 35px 'Cormorant Garamond',serif;color:var(--gold);margin-bottom:12px}
+.booking-info p{color:var(--muted);margin-bottom:15px}
+.booking-form{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:12px;color:var(--gold)}
+.field input,.field select,.field textarea{width:100%;padding:12px;background:#080808;color:white;border:1px solid #444;outline:none}
+.field textarea{min-height:90px}
+.amount-box{grid-column:1/-1;background:#0b0b0b;border:1px solid #4b3a20;padding:15px;margin:5px 0}
+.amount-row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;font-size:13px;border-bottom:1px solid #29231b}
+.amount-row:last-child{border:0}
+.amount-row strong{color:var(--gold)}
+.policy-box{grid-column:1/-1;border:1px solid #574426;background:#17140f;padding:15px;color:#ddd;font-size:12px}
+.policy-box strong{color:var(--gold)}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.contact-card{padding:25px;background:#171717;border:1px solid #393020;text-align:center}
+.contact-card .symbol{font-size:28px;color:var(--gold)}
+.contact-card h3{font:24px 'Cormorant Garamond',serif;color:var(--gold);margin:8px}
+.contact-card p{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.contact-card a{color:var(--gold2,var(--gold))}
+.cta{text-align:center;padding:80px 15px;background:linear-gradient(#000c,#000d),url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1600&q=80') center/cover}
+.cta h2{font:700 clamp(35px,6vw,55px) 'Cormorant Garamond',serif}
+.cta p{color:#ddd;margin:15px 0 25px}
+footer{text-align:center;padding:35px 0;background:#050505;border-top:1px solid #393020}
+.footer-logo{font:700 30px 'Cormorant Garamond',serif;color:var(--gold)}
+footer p{color:var(--muted);font-size:13px;margin:8px}
+.footer-links{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin:18px}
+.footer-links a{font-size:13px;color:#ccc}
+.admin-link{color:var(--gold)!important;border:1px solid #66502d;padding:5px 12px;cursor:pointer}
+.whatsapp-float{position:fixed;right:18px;bottom:18px;z-index:25;background:#20bd65;color:white;border-radius:30px;padding:12px 18px;font-weight:bold}
+
+/* ADMIN PANEL */
+.admin-overlay{display:none;position:fixed;inset:0;z-index:100;background:#000e;overflow:auto;padding:15px}
+.admin-box{width:min(1100px,100%);margin:25px auto;background:#111;border:1px solid var(--gold);padding:22px;position:relative}
+.admin-box h2{font:700 32px 'Cormorant Garamond',serif;color:var(--gold);margin-bottom:15px}
+.admin-close{position:absolute;right:15px;top:10px;background:none;border:0;color:white;font-size:28px;cursor:pointer}
+.admin-login{max-width:420px;margin:25px auto}
+.admin-input{width:100%;padding:13px;margin:7px 0 15px;background:#080808;border:1px solid #555;color:white}
+.admin-btn{padding:9px 14px;background:var(--gold);color:#111;border:0;font-weight:bold;cursor:pointer;margin:3px}
+.admin-btn.secondary{background:#333;color:white}
+.admin-message{color:#ffb6a8;font-size:13px;margin:8px 0}
+.admin-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.admin-stat{padding:15px;background:#1b1b1b;border:1px solid #493b25}
+.admin-stat strong{display:block;color:var(--gold);font-size:25px}
+.admin-stat span{font-size:12px;color:#aaa}
+.admin-table-wrap{overflow-x:auto;margin-top:15px}
+.admin-table{width:100%;border-collapse:collapse;min-width:1050px}
+.admin-table th,.admin-table td{border:1px solid #393939;padding:9px;text-align:left;font-size:12px;vertical-align:top}
+.admin-table th{color:var(--gold);background:#1b1b1b}
+.admin-table select{background:#080808;color:white;border:1px solid #555;padding:5px}
+@media(max-width:800px){
+.menu-btn{display:block}
+.nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#090909;padding:20px;flex-direction:column;border-bottom:1px solid var(--gold)}
+.nav-links.show{display:flex}
+.about-grid,.booking-wrap{grid-template-columns:1fr}
+.services-grid{grid-template-columns:repeat(2,1fr)}
+.feature-grid{grid-template-columns:repeat(2,1fr)}
+.contact-grid{grid-template-columns:1fr}
 }
-html{scroll-behavior:smooth;scroll-padding-top:85px}
-body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
-
-header{
- background:linear-gradient(120deg,#10152f,#302052,#202c5c);
- color:white;text-align:center;padding:20px 15px;
- border-bottom:4px solid var(--gold)
-}
-
-/* NRTH LOGO - TOP AND FOOTER */
-.brand-logo{
- display:block;
- width:150px;
- max-width:65%;
- height:auto;
- margin:0 auto 8px;
- filter:drop-shadow(0 4px 9px #0008)
-}
-.footer-logo{
- width:230px;
- max-width:75%;
- margin:0 auto 18px
-}
-header h1{color:var(--gold);font-size:clamp(25px,5vw,39px);margin:0;letter-spacing:1px}
-header p{margin:7px 0 0;color:#f4e8ca;font-size:17px}
-
-nav{position:sticky;top:0;z-index:20;background:#141a38;padding:9px 5px;text-align:center;box-shadow:0 4px 15px #0002}
-nav a{display:inline-block;color:white;text-decoration:none;padding:7px 10px;margin:3px;border-radius:22px;font-size:14px;font-weight:bold}
-nav a:hover{background:var(--gold);color:#171b32}
-
-.hero{
- text-align:center;color:white;padding:72px 17px 65px;
- background:radial-gradient(circle at 85% 15%,#8d5a9b88,transparent 30%),linear-gradient(135deg,#10152f,#342052,#202c5c)
-}
-.hero-tag{display:inline-block;color:var(--gold);border:1px solid #f2c96d99;border-radius:30px;padding:5px 17px;font-size:13px;letter-spacing:2px;font-weight:bold}
-.hero h2{font-size:clamp(32px,6vw,49px);line-height:1.2;color:var(--gold);margin:18px auto;max-width:850px}
-.hero p{max-width:700px;margin:0 auto 24px;font-size:18px}
-
-.btn{display:inline-block;border:0;cursor:pointer;padding:13px 21px;margin:6px 4px;border-radius:30px;background:linear-gradient(135deg,#ffe39a,#dba83e);color:#172044;font-size:16px;font-weight:bold;text-decoration:none;box-shadow:0 5px 14px #0002}
-.btn-blue{background:linear-gradient(135deg,#344a8c,#17244f);color:white}
-.btn-green{background:linear-gradient(135deg,#25d366,#128c48);color:white}
-.btn-light{background:#edf0fa;color:#26335c;box-shadow:none;border:1px solid #d9deec}
-
-section{max-width:1100px;margin:auto;padding:43px 16px}
-.heading{text-align:center;color:#182650;font-size:clamp(27px,5vw,37px);margin:0 0 10px}
-.subheading{text-align:center;color:var(--muted);margin:0 auto 28px;max-width:700px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:20px}
-.card,.panel,form{background:white;border:1px solid #ececf3;border-radius:19px;padding:20px;box-shadow:0 8px 24px #1826500d}
-.card{overflow:hidden}
-.card img{display:block;width:100%;height:185px;object-fit:cover;border-radius:13px;background:#e7e8ef}
-.card h3{color:#26386c;font-size:20px;margin:13px 0 6px}
-.card p{margin:5px 0 12px;color:#596176}
-.feature{text-align:center;padding:22px;background:white;border-radius:16px;border:1px solid #eee;box-shadow:0 5px 18px #1826500a}
-.feature .symbol{font-size:32px}
-.feature h3{margin:5px;color:#26386c}
-label{display:block;font-weight:bold;margin:12px 0 5px;color:#27365f}
-input,select,textarea{width:100%;padding:14px;border:1px solid #ccd2e0;border-radius:11px;font-size:16px;background:#fff;color:#20243a}
-input:focus,select:focus,textarea:focus{outline:2px solid #f2c96d88;border-color:#d9a83e}
-textarea{min-height:90px;resize:vertical}
-.notice{background:#fff6df;border-left:5px solid var(--gold2);padding:15px;border-radius:9px;margin:15px 0;color:#44391f}
-.booking{padding:15px;margin:12px 0;background:#f8f9fd;border:1px solid #e6e9f2;border-radius:12px}
-.small{font-size:13px;color:#778096}
-.hidden{display:none!important}
-
-footer{
- background:linear-gradient(120deg,#10152f,#302052);
- color:white;text-align:center;padding:35px 15px;
- border-top:4px solid var(--gold)
-}
-footer strong{color:var(--gold);font-size:21px}
-.footer-details{line-height:2;font-size:16px}
-
-@media(max-width:600px){
- header{padding:20px 12px}
- .brand-logo{width:125px}
- .footer-logo{width:190px}
- nav{padding:7px 3px}
- nav a{font-size:12px;padding:6px 7px;margin:2px}
- .hero{padding:54px 14px}
- .hero p{font-size:16px}
- section{padding:32px 13px}
- .card,.panel,form{padding:16px}
- .card img{height:160px}
- .btn{font-size:15px;padding:12px 17px}
+@media(max-width:520px){
+.services-grid,.gallery-grid{grid-template-columns:1fr}
+.booking-form{grid-template-columns:1fr}
+.field.full,.amount-box,.policy-box{grid-column:auto}
+.admin-stats{grid-template-columns:1fr}
 }
 </style>
 </head>
-
 <body>
 
-<header>
- <!-- TOP NRTH LOGO -->
- <svg class="brand-logo" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NRTH Najiya Royal Tent House Logo">
-  <defs>
-   <linearGradient id="goldTop" x1="0" y1="0" x2="0" y2="1">
-    <stop stop-color="#fff1a6"/>
-    <stop offset=".45" stop-color="#f2c96d"/>
-    <stop offset="1" stop-color="#b87918"/>
-   </linearGradient>
-  </defs>
-  <path d="M250 12 L270 47 L310 27 L315 65 L355 54 L350 91 L395 91 L375 125 L125 125 L105 91 L150 91 L145 54 L185 65 L190 27 L230 47 Z" fill="url(#goldTop)" stroke="#8b5510" stroke-width="5"/>
-  <path d="M250 22 L260 52 L290 42 L290 76 L330 72 L315 105 L185 105 L170 72 L210 76 L210 42 L240 52 Z" fill="#25103d" stroke="#ffe39a" stroke-width="3"/>
-  <path d="M75 130 Q250 95 425 130 L450 220 Q250 255 50 220 Z" fill="#17102f" stroke="url(#goldTop)" stroke-width="10"/>
-  <text x="250" y="190" text-anchor="middle" font-family="Georgia,serif" font-size="100" font-weight="bold" fill="url(#goldTop)" stroke="#7b4b0c" stroke-width="2">NRTH</text>
-  <path d="M95 211 Q250 235 405 211" fill="none" stroke="#f2c96d" stroke-width="5"/>
-  <text x="250" y="250" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#f2c96d">NAJIYA ROYAL</text>
-  <text x="250" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#ffffff">TENT HOUSE</text>
- </svg>
+<div class="topbar">ALAM ROYAL EVENTS — YOUR CELEBRATION, OUR RESPONSIBILITY</div>
 
- <h1>NAJIYA ROYAL TENT HOUSE</h1>
- <p>हर खुशी के मौके को बनाएं यादगार</p>
+<header>
+<div class="container nav">
+<a href="#home" class="logo">ALAM ROYAL<small>EVENTS</small></a>
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+<nav class="nav-links" id="navLinks">
+<a href="#home" onclick="closeMenu()">Home</a>
+<a href="#about" onclick="closeMenu()">About</a>
+<a href="#services" onclick="closeMenu()">Services</a>
+<a href="#gallery" onclick="closeMenu()">Gallery</a>
+<a href="#booking" onclick="closeMenu()">Booking</a>
+<a href="#contact" onclick="closeMenu()">Contact</a>
+</nav>
+</div>
 </header>
 
-<nav>
- <a href="#home">Home</a>
- <a href="#categories">Services</a>
- <a href="#booking">Booking</a>
- <a href="#mybooking">My Booking</a>
- <a href="#contact">Contact</a>
-</nav>
+<section class="hero" id="home">
+<div class="container hero-content">
+<div class="eyebrow">WELCOME TO ALAM ROYAL EVENTS</div>
+<h1>Make Your Moments <span class="gold">Royal</span></h1>
+<p>हर खुशी के मौके को बनाएं यादगार। शादी, पार्टी और हर खास आयोजन के लिए शानदार डेकोरेशन और इवेंट सर्विस।</p>
+<div class="actions">
+<a href="#booking" class="btn">BOOK YOUR EVENT</a>
+<a href="#services" class="btn btn-outline">OUR SERVICES</a>
+</div>
+</div>
+</section>
 
-<div class="hero" id="home">
- <div class="hero-tag">✦ WELCOME TO NAJIYA ROYAL ✦</div>
- <h2>Your Celebration,<br>Our Decoration</h2>
- <p>शादी, पार्टी, टेंट, बर्तन, घर की सजावट, DJ और लाइटिंग के लिए भरोसेमंद सेवा। आपकी खुशी हमारा सम्मान है।</p>
- <a class="btn" href="#booking">✦ अभी बुकिंग करें</a>
- <a class="btn btn-green" href="https://wa.me/917043551103" target="_blank">WhatsApp करें</a>
+<section class="section" id="about">
+<div class="container about-grid">
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1000&q=85" alt="Royal event decoration">
+</div>
+<div class="about-text">
+<div class="eyebrow">ABOUT US</div>
+<h2>We Make Every Event <span class="gold">Special</span></h2>
+<p>ALAM ROYAL EVENTS में आपका स्वागत है। हमारा उद्देश्य आपके हर खास मौके को खूबसूरत और यादगार बनाना है।</p>
+<p>शादी, रिसेप्शन, बर्थडे और अन्य आयोजनों के लिए बेहतरीन व्यवस्था और आकर्षक डेकोरेशन।</p>
+<a href="#booking" class="btn">CONTACT US</a>
+</div>
+</div>
+</section>
+
+<section class="section services" id="services">
+<div class="container">
+<div class="section-title">
+<span>WHAT WE OFFER</span><h2>Our Royal Services</h2>
+<p>आपके हर खास मौके के लिए शानदार सेवाएं</p>
+</div>
+<div class="services-grid">
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Wedding decoration">
+<div><h3>Wedding Decoration</h3><p>शादी और निकाह के लिए शानदार डेकोरेशन।</p></div>
+</div>
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80" alt="Stage decoration">
+<div><h3>Stage Decoration</h3><p>खूबसूरत स्टेज और बैकड्रॉप डिजाइन।</p></div>
+</div>
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=800&q=80" alt="Lighting">
+<div><h3>Lighting Setup</h3><p>इवेंट के लिए शानदार लाइटिंग व्यवस्था।</p></div>
+</div>
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="Catering">
+<div><h3>Catering Arrangement</h3><p>मेहमानों के लिए बेहतरीन खाने की व्यवस्था।</p></div>
+</div>
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=800&q=80" alt="Birthday">
+<div><h3>Birthday Party</h3><p>बर्थडे और खास पार्टियों की सजावट।</p></div>
+</div>
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=800&q=80" alt="Event management">
+<div><h3>Event Management</h3><p>पूरे इवेंट की प्लानिंग और मैनेजमेंट।</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container feature-grid">
+<div class="feature"><div class="symbol">✦</div><h3>Premium Quality</h3><p>बेहतरीन क्वालिटी सर्विस</p></div>
+<div class="feature"><div class="symbol">♛</div><h3>Royal Design</h3><p>शानदार और आकर्षक डिजाइन</p></div>
+<div class="feature"><div class="symbol">♡</div><h3>Customer Care</h3><p>ग्राहकों की पूरी देखभाल</p></div>
+<div class="feature"><div class="symbol">✧</div><h3>Best Planning</h3><p>हर आयोजन की अच्छी तैयारी</p></div>
+</div>
+</section>
+
+<section class="section" id="gallery">
+<div class="container">
+<div class="section-title">
+<span>OUR WORK</span><h2>Event Gallery</h2>
+<p>हमारे शानदार इवेंट और डेकोरेशन की झलक</p>
+</div>
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Wedding">
+<img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80" alt="Event">
+<img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80" alt="Decoration">
+<img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="Party">
+<img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=800&q=80" alt="Lighting">
+<img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=800&q=80" alt="Celebration">
+</div>
+</div>
+</section>
+
+<section class="section booking" id="booking">
+<div class="container">
+<div class="section-title">
+<span>RESERVE YOUR DATE</span><h2>Book Your Event</h2>
+<p>अपनी जानकारी भरें, हम आपसे संपर्क करेंगे।</p>
+</div>
+<div class="booking-wrap">
+<div class="booking-info">
+<h3>Let's Plan Something Beautiful</h3>
+<p>बुकिंग के समय कुल रकम का 20% एडवांस जमा करना होगा। बाकी 80% रकम काम पूरा होने के बाद देनी होगी।</p>
+<p class="gold">✦ Wedding & Reception</p>
+<p class="gold">✦ Birthday & Parties</p>
+<p class="gold">✦ Decoration & Lighting</p>
+<p><strong style="color:var(--gold)">मोबाइल / WhatsApp:</strong><br>
+<a href="tel:+917043551103">+91 7043551103</a></p>
+<p><strong style="color:var(--gold)">हमारा पता:</strong><br>
+Gaura Pipra Semrahna,<br>
+Mihipurwa, Bahraich,<br>
+Uttar Pradesh, India.</p>
 </div>
 
-<section>
- <div class="grid">
-  <div class="feature"><div class="symbol">🎪</div><h3>टेंट सर्विस</h3><p>शानदार व्यवस्था</p></div>
-  <div class="feature"><div class="symbol">🍽️</div><h3>बर्तन सर्विस</h3><p>हर कार्यक्रम के लिए</p></div>
-  <div class="feature"><div class="symbol">💐</div><h3>डेकोरेशन</h3><p>खूबसूरत सजावट</p></div>
-  <div class="feature"><div class="symbol">🎵</div><h3>DJ और लाइट</h3><p>शानदार मनोरंजन</p></div>
- </div>
+<form class="booking-form" id="bookingForm">
+<div class="field"><label>आपका नाम *</label><input name="name" required placeholder="अपना नाम लिखें"></div>
+<div class="field"><label>मोबाइल नंबर *</label><input name="phone" required type="tel" placeholder="मोबाइल नंबर"></div>
+<div class="field"><label>Service *</label>
+<select name="service" required>
+<option value="">Select Service</option>
+<option>Wedding Decoration</option>
+<option>Stage Decoration</option>
+<option>Lighting Setup</option>
+<option>Catering Arrangement</option>
+<option>Birthday Party</option>
+<option>Event Management</option>
+<option>Other</option>
+</select>
+</div>
+<div class="field"><label>Event Date *</label><input name="date" type="date" required></div>
+<div class="field"><label>Event Time</label><input name="time" type="time"></div>
+<div class="field"><label>कुल बुकिंग रकम (₹) *</label><input name="totalAmount" id="totalAmount" type="number" min="1" step="1" required placeholder="उदाहरण: 50000"></div>
+
+<div class="amount-box">
+<div class="amount-row"><span>कुल बुकिंग रकम</span><strong id="showTotal">₹0</strong></div>
+<div class="amount-row"><span>20% एडवांस (बुकिंग के समय)</span><strong id="showAdvance">₹0</strong></div>
+<div class="amount-row"><span>80% बाकी (काम पूरा होने के बाद)</span><strong id="showBalance">₹0</strong></div>
+</div>
+
+<div class="field full"><label>Event Location *</label><input name="location" required placeholder="इवेंट का पता"></div>
+<div class="field full"><label>Other Details</label><textarea name="details" placeholder="अपनी जरूरत बताएं"></textarea></div>
+
+<div class="policy-box">
+<strong>बुकिंग, पेमेंट और कैंसिलेशन नियम</strong>
+<p>1. बुकिंग के समय कुल रकम का 20% एडवांस जमा करना होगा।</p>
+<p>2. बाकी 80% रकम काम पूरा होने के बाद देनी होगी।</p>
+<p>3. इवेंट की तारीख से कम-से-कम 5 दिन पहले तक कैंसिलेशन कर सकते हैं।</p>
+<p>4. इवेंट से 5 दिन से कम समय बचने पर कैंसिलेशन स्वीकार नहीं होगा।</p>
+<p>5. एडवांस की वापसी या अन्य समायोजन की शर्तें बुकिंग की पुष्टि के समय लिखित रूप में तय की जाएंगी।</p>
+</div>
+
+<div class="field full">
+<label style="display:flex;align-items:flex-start;gap:9px;color:#ddd">
+<input type="checkbox" id="agreePolicy" required style="width:auto;margin-top:4px">
+मैं 20% एडवांस, काम पूरा होने के बाद 80% पेमेंट और 5 दिन पहले कैंसिलेशन के नियमों से सहमत हूँ।
+</label>
+</div>
+<div class="field full"><button class="btn" type="submit">SUBMIT BOOKING</button></div>
+</form>
+</div>
+</div>
 </section>
 
-<section id="categories">
- <h2 class="heading">हमारी सर्विस और कैटेगरी</h2>
- <p class="subheading">अपनी जरूरत के अनुसार सर्विस चुनें और बुकिंग करें।</p>
- <div class="grid">
-  <div class="card">
-   <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800" alt="Tent and wedding event" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800'">
-   <h3>1. Tent House & Decoration</h3>
-   <p>शामियाना, वाटरप्रूफ तिरपाल, पर्दे, कनात, कुर्सी, टेबल, कारपेट, दरी, पंखे और लाइटिंग।</p>
-   <button class="btn" onclick="choose('Tent House & Decoration')">बुक करें</button>
-  </div>
-
-  <div class="card">
-   <img id="bartanPhoto" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800" alt="Bartan and catering equipment" loading="lazy">
-   <h3>2. Bartan & Catering Equipment</h3>
-   <p>थाली, प्लेट, कटोरी, गिलास, चम्मच, ट्रे, जग, देग, भगोना, कड़ाही और गैस चूल्हा।</p>
-   <button class="btn" onclick="choose('Bartan & Catering Equipment')">बुक करें</button>
-  </div>
-
-  <div class="card">
-   <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800" alt="Wedding decoration" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800'">
-   <h3>3. Wedding Home Decoration</h3>
-   <p>गेट, दरवाजा, कमरा, बेड, फूलों की सजावट, झालर, फेयरी लाइट और वेलकम बोर्ड।</p>
-   <button class="btn" onclick="choose('Wedding Home Decoration')">बुक करें</button>
-  </div>
-
-  <div class="card">
-   <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800" alt="DJ and lighting" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=800'">
-   <h3>4. DJ, Generator & Lighting</h3>
-   <p>DJ, स्पीकर, मिक्सर, माइक, स्टेज लाइट, लेजर लाइट, जनरेटर और बैकअप उपकरण।</p>
-   <button class="btn" onclick="choose('DJ, Generator & Lighting')">बुक करें</button>
-  </div>
- </div>
+<section class="section" id="contact">
+<div class="container">
+<div class="section-title"><span>GET IN TOUCH</span><h2>Contact Us</h2></div>
+<div class="contact-grid">
+<div class="contact-card">
+<div class="symbol">☎</div><h3>Phone</h3>
+<p><a href="tel:+917043551103">+91 7043551103</a></p>
+</div>
+<div class="contact-card">
+<div class="symbol">✉</div><h3>WhatsApp</h3>
+<p><a href="https://wa.me/917043551103" target="_blank">Chat with us: 7043551103</a></p>
+</div>
+<div class="contact-card">
+<div class="symbol">⌖</div><h3>Location</h3>
+<p>Gaura Pipra Semrahna, Mihipurwa, Bahraich, Uttar Pradesh, India</p>
+</div>
+</div>
+</div>
 </section>
 
-<section id="booking">
- <h2 class="heading">ऑनलाइन बुकिंग फॉर्म</h2>
- <p class="subheading">अपनी जानकारी भरें। बुकिंग का विवरण WhatsApp पर भी भेज सकेंगे।</p>
- <form id="bookingForm">
-  <label>आपका नाम *</label>
-  <input id="name" required maxlength="80" placeholder="अपना पूरा नाम">
-
-  <label>मोबाइल नंबर *</label>
-  <input id="phone" type="tel" required maxlength="15" placeholder="मोबाइल नंबर">
-
-  <label>WhatsApp नंबर</label>
-  <input id="whatsapp" type="tel" maxlength="15" placeholder="WhatsApp नंबर (यदि अलग हो)">
-
-  <label>कैटेगरी चुनें *</label>
-  <select id="category" required>
-   <option value="">कैटेगरी चुनें</option>
-   <option>Tent House & Decoration</option>
-   <option>Bartan & Catering Equipment</option>
-   <option>Wedding Home Decoration</option>
-   <option>DJ, Generator & Lighting</option>
-  </select>
-
-  <label>कार्यक्रम की तारीख *</label>
-  <input id="eventDate" type="date" required>
-
-  <label>कार्यक्रम का समय</label>
-  <input id="eventTime" type="time">
-
-  <label>कार्यक्रम का पूरा पता *</label>
-  <textarea id="location" required placeholder="गाँव, शहर और पूरा पता लिखें"></textarea>
-
-  <label>कौन-कौन सा सामान चाहिए?</label>
-  <textarea id="items" placeholder="सामान और उसकी मात्रा लिखें"></textarea>
-
-  <label>कुल बुकिंग कीमत (₹) *</label>
-  <input id="total" type="number" min="1" required placeholder="कुल कीमत">
-  <div class="notice" id="calculation">कुल कीमत डालने पर 20% एडवांस और 80% बाकी रकम दिखाई जाएगी।</div>
-  <button class="btn" type="submit">बुकिंग जमा करें</button>
- </form>
- <div id="bookingResult"></div>
- <p class="small">बुकिंग सेव होने के बाद WhatsApp खुलेगा। संदेश भेजने के लिए WhatsApp में Send दबाएँ।</p>
-</section>
-
-<section id="mybooking">
- <h2 class="heading">अपनी बुकिंग देखें</h2>
- <p class="subheading">उसी मोबाइल नंबर से बुकिंग खोजें जो फॉर्म में दिया था।</p>
- <div class="panel">
-  <label>बुकिंग मोबाइल नंबर</label>
-  <input id="searchPhone" type="tel" placeholder="मोबाइल नंबर डालें">
-  <button class="btn" onclick="findBooking()">बुकिंग खोजें</button>
-  <div id="myResult"></div>
- </div>
-</section>
-
-<section id="cancellation">
- <h2 class="heading">बुकिंग कैंसिलेशन अनुरोध</h2>
- <div class="notice">कृपया कार्यक्रम से कम-से-कम 5 दिन पहले कैंसिलेशन अनुरोध भेजें। एडवांस वापसी की शर्तें बुकिंग के समय तय नियमों और लागू कानून के अनुसार होंगी।</div>
- <div class="panel">
-  <label>बुकिंग ID</label>
-  <input id="cancelId" placeholder="NRTH-123456">
-  <button class="btn" onclick="cancelBooking()">कैंसिलेशन अनुरोध भेजें</button>
-  <div id="cancelResult"></div>
- </div>
-</section>
-
-<section id="payment">
- <h2 class="heading">पेमेंट जानकारी</h2>
- <div class="card">
-  <h3>बुकिंग पेमेंट नियम</h3>
-  <p>बुकिंग के लिए कुल कीमत का <b>20% एडवांस</b> निर्धारित है।</p>
-  <p>बाकी <b>80% रकम</b> कार्यक्रम के अनुसार देय होगी।</p>
-  <div class="notice">अभी वेबसाइट पर ऑनलाइन पेमेंट गेटवे नहीं जुड़ा है। पेमेंट की पुष्टि सीधे टेंट हाउस से करें।</div>
- </div>
-</section>
-
-<section id="contact">
- <h2 class="heading">हमसे संपर्क करें</h2>
- <div class="card">
-  <h3>NAJIYA ROYAL TENT HOUSE</h3>
-  <p><b>Owner: NUREALAM</b></p>
-  <p>📍 Gaura Pipra Semrahna, Mihipurwa, Bahraich, Uttar Pradesh, India</p>
-  <p>📞 +91 7043551103</p>
-  <a class="btn btn-blue" href="tel:+917043551103">कॉल करें</a>
-  <a class="btn btn-light" href="sms:+917043551103">SMS करें</a>
-  <a class="btn btn-green" href="https://wa.me/917043551103" target="_blank">WhatsApp करें</a>
- </div>
-</section>
-
-<section id="photo">
- <h2 class="heading">फोटो प्रीव्यू</h2>
- <div class="card">
-  <p>अपने सामान या सजावट की फोटो चुनें।</p>
-  <input type="file" id="photoInput" accept="image/*">
-  <img id="preview" class="hidden" style="width:100%;max-width:350px;margin-top:15px;border-radius:12px" alt="Photo preview">
-  <p class="small">यह फोटो केवल इसी डिवाइस पर अस्थायी रूप से दिखाई देगी। स्थायी फोटो अपलोड के लिए सर्वर की जरूरत होगी।</p>
- </div>
+<section class="cta">
+<h2>Your Dream Event Starts Here</h2>
+<p>आपके खास दिन को यादगार बनाना हमारा काम है।</p>
+<a href="#booking" class="btn">BOOK NOW</a>
 </section>
 
 <footer>
- <!-- SAME NRTH LOGO AT BOTTOM -->
- <svg class="brand-logo footer-logo" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NRTH Najiya Royal Tent House Logo">
-  <defs>
-   <linearGradient id="goldBottom" x1="0" y1="0" x2="0" y2="1">
-    <stop stop-color="#fff1a6"/>
-    <stop offset=".45" stop-color="#f2c96d"/>
-    <stop offset="1" stop-color="#b87918"/>
-   </linearGradient>
-  </defs>
-  <path d="M250 12 L270 47 L310 27 L315 65 L355 54 L350 91 L395 91 L375 125 L125 125 L105 91 L150 91 L145 54 L185 65 L190 27 L230 47 Z" fill="url(#goldBottom)" stroke="#8b5510" stroke-width="5"/>
-  <path d="M250 22 L260 52 L290 42 L290 76 L330 72 L315 105 L185 105 L170 72 L210 76 L210 42 L240 52 Z" fill="#25103d" stroke="#ffe39a" stroke-width="3"/>
-  <path d="M75 130 Q250 95 425 130 L450 220 Q250 255 50 220 Z" fill="#17102f" stroke="url(#goldBottom)" stroke-width="10"/>
-  <text x="250" y="190" text-anchor="middle" font-family="Georgia,serif" font-size="100" font-weight="bold" fill="url(#goldBottom)" stroke="#7b4b0c" stroke-width="2">NRTH</text>
-  <path d="M95 211 Q250 235 405 211" fill="none" stroke="#f2c96d" stroke-width="5"/>
-  <text x="250" y="250" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#f2c96d">NAJIYA ROYAL</text>
-  <text x="250" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#ffffff">TENT HOUSE</text>
- </svg>
-
- <strong>NAJIYA ROYAL TENT HOUSE</strong>
- <div class="footer-details">
-  Owner: NUREALAM<br>
-  Gaura Pipra Semrahna, Mihipurwa, Bahraich, Uttar Pradesh, India<br>
-  Phone / WhatsApp: +91 7043551103<br>
-  © 2026 All Rights Reserved
- </div>
+<div class="container">
+<div class="footer-logo">ALAM ROYAL EVENTS</div>
+<p>Your Celebration, Our Responsibility</p>
+<p>Gaura Pipra Semrahna, Mihipurwa, Bahraich, Uttar Pradesh, India</p>
+<p><a href="tel:+917043551103" style="color:var(--gold)">+91 7043551103</a></p>
+<div class="footer-links">
+<a href="#home">Home</a><a href="#services">Services</a>
+<a href="#booking">Booking</a><a href="#contact">Contact</a>
+<a href="#" class="admin-link" onclick="openAdmin();return false">ADMIN PANEL</a>
+</div>
+<p>© <span id="year"></span> ALAM ROYAL EVENTS. All Rights Reserved.</p>
+</div>
 </footer>
 
+<a href="https://wa.me/917043551103" class="whatsapp-float" target="_blank">WhatsApp</a>
+
+<!-- ADMIN PANEL -->
+<div class="admin-overlay" id="adminOverlay">
+<div class="admin-box">
+<button class="admin-close" onclick="closeAdmin()">×</button>
+
+<div id="adminLogin" class="admin-login">
+<h2>Admin Login</h2>
+<p style="color:#aaa;font-size:13px">अपने Admin ID और Password से लॉगिन करें।</p>
+<label>Admin ID</label>
+<input class="admin-input" id="adminUser" placeholder="Admin ID">
+<label>Password</label>
+<input class="admin-input" id="adminPass" type="password" placeholder="Password">
+<button class="admin-btn" onclick="loginAdmin()">LOGIN</button>
+<p class="admin-message" id="loginMessage"></p>
+</div>
+
+<div id="adminDashboard" style="display:none">
+<h2>ALAM ROYAL — Admin Dashboard</h2>
+<p style="color:#aaa;font-size:12px">Website Booking Management</p>
+<div class="admin-stats">
+<div class="admin-stat"><strong id="totalBookings">0</strong><span>Total Bookings</span></div>
+<div class="admin-stat"><strong id="pendingBookings">0</strong><span>Pending</span></div>
+<div class="admin-stat"><strong id="confirmedBookings">0</strong><span>Confirmed</span></div>
+</div>
+<button class="admin-btn" onclick="exportBookings()">DOWNLOAD CSV</button>
+<button class="admin-btn secondary" onclick="renderBookings()">REFRESH</button>
+<button class="admin-btn secondary" onclick="logoutAdmin()">LOGOUT</button>
+<div class="admin-table-wrap">
+<table class="admin-table">
+<thead><tr>
+<th>Date Added</th><th>Name</th><th>Phone</th><th>Service</th>
+<th>Event Date</th><th>Location</th><th>Total</th><th>Advance 20%</th><th>Balance 80%</th><th>Status</th><th>Action</th>
+</tr></thead>
+<tbody id="bookingRows"></tbody>
+</table>
+</div>
+<p style="font-size:11px;color:#999;margin-top:15px">बुकिंग इसी डिवाइस के ब्राउज़र में सेव होती हैं।</p>
+</div>
+</div>
+</div>
+
 <script>
-const PHONE="917043551103";
-const KEY="najiya_royal_bookings";
+const WHATSAPP_NUMBER = "917043551103";
+const BOOKING_KEY = "alam_royal_event_bookings";
 
-/* बर्तन वाली फोटो के लिए वैकल्पिक चित्र */
-const bartanFallback =
-"data:image/svg+xml;charset=UTF-8,"+
-encodeURIComponent(`
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-  <stop stop-color="#17264d"/>
-  <stop offset="1" stop-color="#70477c"/>
- </linearGradient>
- <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
-  <stop stop-color="#ffffff"/>
-  <stop offset=".45" stop-color="#b9c6d4"/>
-  <stop offset="1" stop-color="#68788e"/>
- </linearGradient>
-</defs>
-<rect width="800" height="500" fill="url(#bg)"/>
-<circle cx="400" cy="230" r="180" fill="#f2c96d" opacity=".12"/>
-<g stroke="#e8edf5" stroke-width="12" fill="url(#metal)">
- <ellipse cx="260" cy="270" rx="135" ry="65"/>
- <ellipse cx="260" cy="250" rx="115" ry="45" fill="#eef3f7"/>
- <ellipse cx="520" cy="270" rx="110" ry="58"/>
- <ellipse cx="520" cy="250" rx="90" ry="38" fill="#eef3f7"/>
- <path d="M310 130 Q400 75 490 130 L470 210 Q400 250 330 210 Z"/>
- <path d="M325 130 Q400 105 475 130" fill="none"/>
- <path d="M345 110 L455 110" fill="none" stroke-width="18" stroke-linecap="round"/>
-</g>
-<g fill="#f2c96d" font-family="Arial" text-anchor="middle">
- <text x="400" y="410" font-size="34" font-weight="bold">BARTAN &amp; CATERING</text>
- <text x="400" y="450" font-size="23">PLATES • UTENSILS • EQUIPMENT</text>
-</g>
-</svg>`);
+document.getElementById("year").textContent = new Date().getFullYear();
 
-const bartanPhoto=document.getElementById("bartanPhoto");
-bartanPhoto.addEventListener("error",function(){
- this.onerror=null;
- this.src=bartanFallback;
-});
-
-function getBookings(){
- try{return JSON.parse(localStorage.getItem(KEY)||"[]")}
- catch(e){return []}
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("show");
 }
-function saveBookings(data){
- localStorage.setItem(KEY,JSON.stringify(data));
-}
-function choose(category){
- document.getElementById("category").value=category;
- document.getElementById("booking").scrollIntoView({behavior:"smooth"});
-}
-function money(value){
- return Number(value).toLocaleString("en-IN");
-}
-function calculate(){
- const total=Number(document.getElementById("total").value)||0;
- const advance=Math.ceil(total*.20);
- const balance=total-advance;
- document.getElementById("calculation").innerHTML=
- "कुल कीमत: ₹"+money(total)+
- "<br>20% एडवांस: ₹"+money(advance)+
- "<br>80% बाकी: ₹"+money(balance);
-}
-document.getElementById("total").addEventListener("input",calculate);
-
-document.getElementById("bookingForm").addEventListener("submit",function(e){
- e.preventDefault();
-
- const date=document.getElementById("eventDate").value;
- const today=new Date();
- today.setHours(0,0,0,0);
- const eventDay=new Date(date+"T00:00:00");
-
- if(eventDay<today){
-  alert("कृपया भविष्य की तारीख चुनें।");
-  return;
- }
-
- const total=Number(document.getElementById("total").value);
- if(!Number.isFinite(total)||total<=0){
-  alert("कृपया सही कीमत डालें।");
-  return;
- }
-
- const advance=Math.ceil(total*.20);
- const booking={
-  id:"NRTH-"+Date.now(),
-  name:document.getElementById("name").value.trim(),
-  phone:document.getElementById("phone").value.trim(),
-  whatsapp:document.getElementById("whatsapp").value.trim(),
-  category:document.getElementById("category").value,
-  date:date,
-  time:document.getElementById("eventTime").value,
-  location:document.getElementById("location").value.trim(),
-  items:document.getElementById("items").value.trim(),
-  total:total,
-  advance:advance,
-  balance:total-advance,
-  status:"Pending"
- };
-
- try{
-  const data=getBookings();
-  data.push(booking);
-  saveBookings(data);
- }catch(err){
-  alert("बुकिंग इस डिवाइस में सेव नहीं हो सकी। कृपया दोबारा कोशिश करें।");
-  return;
- }
-
- document.getElementById("bookingResult").innerHTML=
- "<div class='notice'>बुकिंग इस डिवाइस में सेव हो गई।<br>Booking ID: <b>"+booking.id+
- "</b><br>एडवांस: ₹"+money(advance)+
- " | बाकी: ₹"+money(booking.balance)+"</div>";
-
- const msg="New Booking - NAJIYA ROYAL TENT HOUSE\n"+
- "Booking ID: "+booking.id+
- "\nName: "+booking.name+
- "\nPhone: "+booking.phone+
- "\nWhatsApp: "+booking.whatsapp+
- "\nCategory: "+booking.category+
- "\nDate: "+booking.date+
- "\nTime: "+booking.time+
- "\nAddress: "+booking.location+
- "\nItems: "+booking.items+
- "\nTotal: Rs "+booking.total+
- "\nAdvance 20%: Rs "+booking.advance+
- "\nBalance 80%: Rs "+booking.balance;
-
- window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg),"_blank");
- this.reset();
- calculate();
-});
-
-function safe(v){
- return String(v||"").replace(/[&<>"']/g,function(c){
-  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
- });
-}
-function bookingHTML(b){
- return "<div class='booking'><b>"+safe(b.id)+"</b>"+
- "<br>नाम: "+safe(b.name)+
- "<br>कैटेगरी: "+safe(b.category)+
- "<br>तारीख: "+safe(b.date)+
- "<br>कुल: ₹"+money(b.total)+
- "<br>एडवांस: ₹"+money(b.advance)+
- "<br>बाकी: ₹"+money(b.balance)+
- "<br>स्टेटस: <b>"+safe(b.status)+"</b></div>";
-}
-function findBooking(){
- const phone=document.getElementById("searchPhone").value.trim();
- const found=getBookings().filter(b=>b.phone===phone||b.whatsapp===phone);
- const out=document.getElementById("myResult");
- if(!phone){out.innerHTML="<p>पहले मोबाइल नंबर डालें।</p>";return;}
- if(!found.length){out.innerHTML="<p>इस नंबर से कोई बुकिंग नहीं मिली।</p>";return;}
- out.innerHTML=found.map(bookingHTML).join("");
-}
-function cancelBooking(){
- const id=document.getElementById("cancelId").value.trim();
- const data=getBookings();
- const index
- 
+function closeMenu()
