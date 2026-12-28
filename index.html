@@ -7,192 +7,449 @@
 <title>ALAM ROYAL TENT HOUSE</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#091326;color:#f7f1e8;line-height:1.6}
 :root{--gold:#f2c96d;--purple:#54266f;--panel:#17152b;--border:#70508a;--green:#25d366}
-.container{width:92%;max-width:1150px;margin:auto}
-.top{background:#060b16;color:#d9cba9;padding:9px 4%;font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-header{background:#0b1428;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0}
-.brand{display:flex;align-items:center;gap:12px}
-.logo{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:21px;font-weight:bold}
-.brand h2{color:var(--gold);font-size:19px}
-.brand small{font-size:9px;letter-spacing:2px;color:#ddd}
-.links{display:flex;gap:14px;flex-wrap:wrap}
-.links a{font-size:12px;color:white;text-decoration:none}
-.links a:hover{color:var(--gold)}
-.hero{padding:90px 0;background:linear-gradient(90deg,#071020ed,#07102075),url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1600&q=85') center/cover}
+body{font-family:Arial,sans-serif;background:#091326;color:#f7f1e8;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.topbar{background:#17152b;padding:8px 4%;text-align:center;color:var(--gold);font-size:13px}
+header{position:sticky;top:0;z-index:10;background:#091326;border-bottom:1px solid var(--border);padding:12px 4%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-icon{width:46px;height:46px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:bold;font-size:20px}
+.logo h2{font-size:18px;color:var(--gold)}
+.logo small{font-size:10px;letter-spacing:1px}
+nav{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+nav a:hover{color:var(--gold)}
+section{padding:35px 4%;scroll-margin-top:100px}
+.hero{min-height:360px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(9,19,38,.95),rgba(9,19,38,.5)),url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1400&q=85') center/cover}
 .hero-content{max-width:650px}
-.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px}
-.hero h1{font-family:Georgia,serif;font-size:clamp(38px,7vw,68px);line-height:1.1;margin:17px 0}
-.hero h1 span{color:var(--gold)}
-.hero p{font-size:14px;color:#eee;margin-bottom:22px}
-.btn{display:inline-block;padding:12px 19px;background:var(--gold);color:#15100a;border:0;border-radius:5px;font-weight:bold;text-decoration:none;cursor:pointer;font-size:13px}
-.btn-outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
-.green{background:var(--green);color:#071326}
-section{padding:50px 0}
-.heading{text-align:center;margin-bottom:25px}
-.heading h2{font-family:Georgia,serif;color:var(--gold);font-size:35px}
-.heading p{color:#c4b7d1;font-size:12px}
-.stats{background:#121b30;border-block:1px solid var(--border)}
-.stats .container{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
-.stat{padding:17px;border-right:1px solid var(--border)}
-.stat:last-child{border:0}
-.stat strong{display:block;color:var(--gold);font-size:24px}
-.stat span{font-size:11px;color:#c5bbd3}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:var(--panel);border:1px solid var(--border);border-radius:7px;overflow:hidden}
-.card img{width:100%;height:180px;object-fit:cover;display:block}
-.card-body{padding:15px}
-.card h3{color:var(--gold);font-family:Georgia,serif;font-size:23px}
-.card p{font-size:12px;color:#c5bbd3;margin:7px 0}
-.card .btn{margin-top:10px}
-.panel{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:18px}
-.panel h3{color:var(--gold);font-family:Georgia,serif;font-size:25px;margin-bottom:12px}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero h1{font-size:36px;color:var(--gold);line-height:1.2;margin-bottom:12px}
+.hero p{margin:12px 0 20px}
+.btn{display:inline-block;border:0;border-radius:7px;padding:11px 17px;background:var(--gold);color:#17152b;font-weight:bold;cursor:pointer;margin:4px}
+.btn-purple{background:var(--purple);color:white}
+.btn-green{background:var(--green);color:#071b0e}
+.heading{text-align:center;color:var(--gold);font-size:25px;margin-bottom:22px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:20px 4%;background:#17152b;text-align:center}
+.stat{padding:10px;border:1px solid var(--border);border-radius:8px}
+.stat strong{display:block;color:var(--gold);font-size:20px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.service{background:var(--panel);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.service img{width:100%;height:130px;object-fit:cover}
+.service h3{color:var(--gold);padding:9px 12px 0}
+.service p{padding:0 12px 12px;font-size:13px}
+.panel{max-width:1000px;margin:auto;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:18px}
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .field{display:flex;flex-direction:column;gap:5px}
-.field label{font-size:12px;color:var(--gold)}
-.full{grid-column:1/-1}
-input,textarea{width:100%;padding:11px;background:#0b1428;color:white;border:1px solid var(--border);border-radius:5px;font-size:13px}
-textarea{min-height:75px}
-.note{font-size:11px;color:#c5bbd3;margin-top:10px}
-.inventory-title{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;margin:20px 0 10px}
-.inventory-title h4{font-family:Georgia,serif;font-size:25px;color:var(--gold)}
-.count{font-size:11px;color:var(--gold);border:1px solid var(--border);border-radius:20px;padding:5px 12px}
-.inventory-category{border:1px solid var(--border);background:linear-gradient(120deg,#21152f,#15152a);border-radius:7px;margin:10px 0;overflow:hidden}
-.inventory-category summary{padding:14px;cursor:pointer;list-style:none;color:#f0d8ff;font-size:14px;font-weight:bold;display:flex;justify-content:space-between}
-.inventory-category summary:after{content:"＋";color:var(--gold);font-size:20px}
-.inventory-category[open] summary{background:#39234e;color:var(--gold);border-bottom:1px solid var(--border)}
-.inventory-category[open] summary:after{content:"−"}
-.item-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}
-.item-row{display:grid;grid-template-columns:20px 1fr 68px;align-items:center;gap:7px;background:#101427;border:1px solid #383354;border-radius:5px;padding:8px}
-.item-row label{font-size:11px;color:#eee4fa;cursor:pointer}
-.item-row input[type=checkbox]{width:18px;height:18px;accent-color:#e9b93f}
-.item-row input[type=number]{padding:7px;font-size:11px;min-width:0}
-.item-row input:disabled{opacity:.35}
-.selection,.payment{background:#0b1428;border:1px solid var(--border);padding:14px;margin-top:15px;border-radius:7px}
-.selection h4,.payment h4{color:var(--gold);font-family:Georgia,serif;font-size:22px}
-.selected-list{font-size:12px;max-height:300px;overflow:auto}
-.selected-list div{padding:6px 0;border-bottom:1px solid #383354}
-.total-count{color:var(--gold);font-weight:bold;margin-top:10px;font-size:12px}
-.empty{color:#c5bbd3;font-size:12px}
-.payment p{font-size:12px;color:#c5bbd3}
-.form-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
-.form-buttons button{flex:1;min-width:130px}
-.cancel-box{background:#21152f;border:2px solid #e5a64e;border-radius:8px;padding:18px}
-.cancel-box h3{color:var(--gold);font-size:24px}
-.cancel-box p{font-size:12px;color:#eee;margin:8px 0}
-footer{background:#060b16;border-top:1px solid var(--border);padding:30px 0;text-align:center}
-footer h2{color:var(--gold);font-size:23px}
-footer p{font-size:12px;color:#c5bbd3;margin:6px 0}
-@media(max-width:700px){.nav{align-items:flex-start;flex-direction:column}.links{gap:12px}.hero{padding:65px 0}.cards{grid-template-columns:1fr 1fr}.item-grid,.form-grid{grid-template-columns:1fr}.full{grid-column:auto}}
-@media(max-width:430px){.cards{grid-template-columns:1fr}.stats .container{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:1/-1}}
+.field.full{grid-column:1/-1}
+label{font-size:14px;color:var(--gold)}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--border);border-radius:6px;background:#091326;color:white;font-size:14px}
+input:focus,textarea:focus,select:focus{outline:1px solid var(--gold)}
+textarea{min-height:90px;resize:vertical}
+.subheading{color:var(--gold);margin:22px 0 8px;font-size:19px}
+.note{font-size:13px;color:#d5c9dc;margin-bottom:12px}
+.inventory-category{border:1px solid var(--border);border-radius:8px;margin:10px 0;overflow:hidden;background:#111a30}
+.inventory-category summary{padding:12px;background:#28203e;color:var(--gold);font-weight:bold;cursor:pointer}
+.item-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:12px}
+.item-row{display:flex;align-items:center;gap:7px;background:#17152b;border:1px solid #403454;border-radius:6px;padding:8px;font-size:13px}
+.item-row input[type=checkbox]{width:17px;height:17px;accent-color:var(--gold);flex-shrink:0}
+.item-row span{flex:1}
+.item-row input[type=number]{width:65px;padding:6px}
+.summary-box{background:#091326;border:1px solid var(--border);padding:12px;border-radius:8px;margin:14px 0}
+.summary-box h3{color:var(--gold);font-size:17px}
+#selectedList{font-size:13px;white-space:pre-line;margin-top:8px}
+.total{color:var(--gold);font-weight:bold;margin-top:8px}
+.help{background:#28203e;border-radius:8px;padding:13px;margin-top:15px;font-size:13px}
+.danger{border:2px solid #e65b5b}
+.danger h2{color:#ff7777}
+.contact{text-align:center;background:#17152b}
+.contact p{margin:7px}
+footer{text-align:center;background:#070d19;padding:17px;font-size:12px;color:#c9bfd0}
+@media(max-width:650px){
+ .hero h1{font-size:29px}
+ .services{grid-template-columns:repeat(2,1fr)}
+ .form-grid{grid-template-columns:1fr}
+ .field.full{grid-column:auto}
+ .item-grid{grid-template-columns:1fr}
+ nav{gap:10px}
+ .stats{grid-template-columns:1fr}
+}
+@media(max-width:380px){.services{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="top"><span>📍 Gaura Pipra Semrahna, Mihipurwa, Bahraich, UP</span><span>📞 +91 7043551103</span></div>
-<header><div class="container nav"><div class="brand"><div class="logo">AR</div><div><h2>ALAM ROYAL TENT HOUSE</h2><small>YOUR EVENT, OUR RESPONSIBILITY</small></div></div><nav class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#booking">Booking</a><a href="#cancel">Cancel Booking</a><a href="#contact">Contact</a></nav></div></header>
-<section class="hero" id="home"><div class="container hero-content"><div class="eyebrow">WELCOME TO ALAM ROYAL TENT HOUSE</div><h1>Your Celebration,<br><span>Our Decoration</span></h1><p>शादी, पार्टी, प्रोग्राम और हर खास मौके के लिए टेंट, कुर्सी, टेबल, बर्तन, DJ, लाइट और सभी प्रकार की सुविधाएं उपलब्ध हैं।</p><a href="#booking" class="btn">BOOK NOW</a> <a href="https://wa.me/917043551103" class="btn btn-outline">WHATSAPP</a></div></section>
-<div class="stats"><div class="container"><div class="stat"><strong>7+</strong><span>सामान की कैटेगरी</span></div><div class="stat"><strong>ROYAL</strong><span>शानदार व्यवस्था</span></div><div class="stat"><strong>24/7</strong><span>बुकिंग संपर्क</span></div></div></div>
-<section id="services"><div class="container"><div class="heading"><h2>Our Services</h2><p>आपके हर कार्यक्रम के लिए पूरी व्यवस्था</p></div><div class="cards">
-<div class="card"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=700&q=80"><div class="card-body"><h3>Tent & Shamiana</h3><p>शामियाना, टेंट, कनात और मंडप।</p><a href="#booking" class="btn">Book Now</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=700&q=80"><div class="card-body"><h3>Chair & Table</h3><p>VIP कुर्सी, सोफा और टेबल।</p><a href="#booking" class="btn">Book Now</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=700&q=80"><div class="card-body"><h3>Carpet & Bedding</h3><p>कारपेट, गद्दे, तकिये और बिस्तर।</p><a href="#booking" class="btn">Book Now</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=700&q=80"><div class="card-body"><h3>DJ & Sound</h3><p>DJ, स्पीकर, माइक और साउंड।</p><a href="#booking" class="btn">Book Now</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=80"><div class="card-body"><h3>Light & Generator</h3><p>जनरेटर, LED और सजावट लाइट।</p><a href="#booking" class="btn">Book Now</a></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=700&q=80"><div class="card-body"><h3>Bartan & Kitchen</h3><p>देग, भगोना, प्लेट और सभी बर्तन।</p><a href="#booking" class="btn">Book Now</a></div></div>
-</div></div></section>
-<section id="booking"><div class="container"><div class="heading"><h2>Online Booking</h2><p>अपना सामान चुनें और WhatsApp पर बुकिंग भेजें</p></div><div class="panel">
-<h3>01. Customer Details</h3>
+
+<div class="topbar">
+📍 Gaura Pipra Semrahna, Mihipurwa, Bahraich, UP |
+📞 +91 7043551103
+</div>
+
+<header>
+<div class="logo">
+<div class="logo-icon">AR</div>
+<div>
+<h2>ALAM ROYAL TENT HOUSE</h2>
+<small>YOUR EVENT, OUR RESPONSIBILITY</small>
+</div>
+</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#booking">Booking</a>
+<a href="#cancel">Cancel Booking</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Your Celebration,<br>Our Decoration</h1>
+<p>आपके हर खास मौके को शानदार और यादगार बनाने के लिए ALAM ROYAL TENT HOUSE हमेशा तैयार है। शादी, पार्टी और सभी कार्यक्रमों के लिए सामान बुक करें।</p>
+<a class="btn" href="#booking">BOOK NOW</a>
+<a class="btn btn-green" href="https://wa.me/917043551103">WhatsApp</a>
+</div>
+</section>
+
+<div class="stats">
+<div class="stat"><strong>7+</strong>सामान की कैटेगरी</div>
+<div class="stat"><strong>ROYAL</strong>शानदार व्यवस्था</div>
+<div class="stat"><strong>24/7</strong>बुकिंग संपर्क</div>
+</div>
+
+<section id="services">
+<h2 class="heading">हमारी सेवाएं</h2>
+<div class="services">
+<div class="service">
+<img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=600&q=80" alt="Tent">
+<h3>Tent & Shamiana</h3><p>शामियाना, टेंट, कनात और शानदार सजावट।</p>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80" alt="Chair table">
+<h3>Chair & Table</h3><p>कुर्सी, टेबल, सोफा और VIP व्यवस्था।</p>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=600&q=80" alt="Carpet">
+<h3>Carpet & Bedding</h3><p>कारपेट, दरी, गद्दा और बिस्तर।</p>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=600&q=80" alt="DJ">
+<h3>DJ & Sound</h3><p>DJ, स्पीकर, माइक और साउंड सिस्टम।</p>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80" alt="Light">
+<h3>Light & Generator</h3><p>लाइट, झालर और जनरेटर की सुविधा।</p>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80" alt="Kitchen">
+<h3>Bartan & Kitchen</h3><p>खाना बनाने और परोसने के बर्तन।</p>
+</div>
+</div>
+</section>
+
+<section id="booking">
+<h2 class="heading">ऑनलाइन बुकिंग</h2>
+<div class="panel">
+<form id="bookingForm" onsubmit="event.preventDefault();sendBooking()">
+<h3 class="subheading">01. ग्राहक की जानकारी</h3>
 <div class="form-grid">
-<div class="field"><label>पूरा नाम *</label><input id="customerName" placeholder="अपना नाम लिखें"></div>
-<div class="field"><label>मोबाइल नंबर *</label><input id="customerPhone" type="tel" placeholder="मोबाइल नंबर"></div>
-<div class="field"><label>कार्यक्रम की तारीख *</label><input id="eventDate" type="date"></div>
-<div class="field"><label>कार्यक्रम का समय</label><input id="eventTime" type="time"></div>
-<div class="field full"><label>कार्यक्रम का पता *</label><textarea id="eventAddress" placeholder="पूरा पता लिखें"></textarea></div>
+<div class="field">
+<label>ग्राहक का नाम *</label>
+<input id="customerName" required placeholder="अपना नाम लिखें">
 </div>
-<div class="inventory-title"><h4>02. सामान चुनें</h4><span class="count" id="selectedTypes">0 सामान चुना</span></div>
-<p class="note">सामान पर टिक लगाएं और संख्या लिखें। जैसे 10, 20, 50 पीस।</p>
-<div class="inventory" id="inventory"></div>
-<div class="selection"><h4>03. आपका चुना हुआ सामान</h4><div class="selected-list" id="selectedList"><p class="empty">अभी कोई सामान नहीं चुना गया है।</p></div><div class="total-count" id="totalCount">कुल सामान: 0 | कुल मात्रा: 0</div></div>
-<div class="payment"><h4>04. बुकिंग की जानकारी</h4><div class="form-grid">
-<div class="field"><label>कुल अनुमानित किराया (₹)</label><input type="number" min="0" id="totalPrice" placeholder="कुल किराया"></div>
-<div class="field"><label>एडवांस राशि (₹)</label><input type="number" min="0" id="advance" placeholder="एडवांस राशि"></div>
-<div class="field full"><label>अतिरिक्त जानकारी</label><textarea id="extraInfo" placeholder="कोई दूसरी जानकारी लिखें"></textarea></div>
-</div><p class="note">किराया और एडवांस मालिक से तय करें।</p></div>
-<div class="form-buttons"><button class="btn green" onclick="sendBooking()">WHATSAPP पर BOOK करें</button><button class="btn btn-outline" onclick="resetBooking()">RESET</button></div>
-<p class="note">WhatsApp खुलने पर मैसेज देखकर Send दबाएं।</p>
+<div class="field">
+<label>मोबाइल नंबर *</label>
+<input id="customerPhone" type="tel" required placeholder="मोबाइल नंबर">
 </div>
-<div class="panel" style="margin-top:17px"><h3>Booking Help</h3><p class="note">1. अपनी जानकारी भरें।</p><p class="note">2. सात कैटेगरी में सामान चुनें।</p><p class="note">3. हर सामान की संख्या लिखें।</p><p class="note">4. WhatsApp Booking बटन दबाएं।</p><div class="payment"><h4>Contact Number</h4><p>📞 +91 7043551103</p><p>📍 Gaura Pipra Semrahna, Mihipurwa, Bahraich, Uttar Pradesh</p><a class="btn green" style="margin-top:12px" href="https://wa.me/917043551103">WhatsApp पर बात करें</a></div></div>
-</div></section>
-<section id="cancel"><div class="container"><div class="heading"><h2>Booking Cancellation</h2><p>बुकिंग रद्द करने के लिए WhatsApp पर संपर्क करें</p></div><div class="cancel-box"><h3>Booking Cancel Request</h3><p>अपना नाम और मोबाइल नंबर लिखकर WhatsApp पर Cancellation Request भेजें।</p><p><strong>जरूरी सूचना:</strong> एडवांस राशि की वापसी बुकिंग के समय तय की गई शर्तों के अनुसार होगी।</p><div class="form-grid"><div class="field"><label>आपका नाम *</label><input id="cancelName" placeholder="अपना नाम"></div><div class="field"><label>मोबाइल नंबर *</label><input id="cancelPhone" type="tel" placeholder="मोबाइल नंबर"></div><div class="field full"><label>रद्द करने का कारण</label><textarea id="cancelReason" placeholder="Cancellation का कारण लिखें"></textarea></div></div><button class="btn green" style="margin-top:13px;width:100%" onclick="sendCancellation()">SEND CANCELLATION REQUEST</button></div></div></section>
-<section id="contact"><div class="container"><div class="heading"><h2>Contact Us</h2><p>हमसे संपर्क करें</p></div><div class="panel" style="text-align:center"><h3>ALAM ROYAL TENT HOUSE</h3><p>📍 Gaura Pipra Semrahna, Mihipurwa, Bahraich, Uttar Pradesh, India</p><p>📞 +91 7043551103</p><p style="margin:12px"><a href="https://wa.me/917043551103" class="btn green">Chat on WhatsApp</a></p></div></div></section>
-<footer><div class="container"><h2>ALAM ROYAL TENT HOUSE</h2><p>YOUR EVENT, OUR RESPONSIBILITY</p><p>Gaura Pipra Semrahna, Mihipurwa, Bahraich, Uttar Pradesh</p><p>Contact: +91 7043551103</p><p>© <span id="year"></span> ALAM ROYAL TENT HOUSE. All Rights Reserved.</p></div></footer>
+<div class="field">
+<label>कार्यक्रम की तारीख *</label>
+<input id="eventDate" type="date" required>
+</div>
+<div class="field">
+<label>कार्यक्रम का समय</label>
+<input id="eventTime" type="time">
+</div>
+<div class="field full">
+<label>कार्यक्रम का पूरा पता *</label>
+<textarea id="eventAddress" required placeholder="गांव, शहर और पूरा पता लिखें"></textarea>
+</div>
+</div>
+
+<h3 class="subheading">02. सामान चुनें - 7 कैटेगरी</h3>
+<p class="note">सामान पर टिक लगाएं और उसकी संख्या लिखें। जैसे 10, 20 या 50 पीस।</p>
+<div id="inventory"></div>
+
+<div class="field" style="margin-top:14px">
+<label>अपना सामान खुद लिखें</label>
+<textarea id="customItems" placeholder="लिस्ट में सामान न मिले तो उसका नाम और मात्रा लिखें। जैसे: 10 बड़ी मेज, 5 पानी के ड्रम, 20 प्लेट"></textarea>
+</div>
+
+<div class="summary-box">
+<h3>आपका चुना हुआ सामान</h3>
+<div id="selectedList">अभी कोई सामान नहीं चुना गया है।</div>
+<div class="total">कुल चुनी गई मात्रा: <span id="totalCount">0</span></div>
+</div>
+
+<h3 class="subheading">03. पेमेंट और अन्य जानकारी</h3>
+<div class="form-grid">
+<div class="field">
+<label>कुल अनुमानित कीमत (₹)</label>
+<input id="totalPrice" type="number" min="0" placeholder="कीमत लिखें">
+</div>
+<div class="field">
+<label>एडवांस राशि (₹)</label>
+<input id="advance" type="number" min="0" placeholder="एडवांस राशि">
+</div>
+<div class="field full">
+<label>अन्य जानकारी</label>
+<textarea id="extraInfo" placeholder="कोई विशेष जानकारी हो तो लिखें"></textarea>
+</div>
+</div>
+
+<div class="help">
+<strong style="color:var(--gold)">बुकिंग की जानकारी</strong><br>
+बुकिंग भेजने के लिए नीचे WhatsApp बटन दबाएं। आपकी जानकारी और चुना हुआ सामान WhatsApp पर भेज दिया जाएगा। बुकिंग की पुष्टि फोन पर की जाएगी।
+</div>
+<div style="margin-top:15px">
+<button class="btn btn-green" type="submit">WhatsApp पर बुक करें</button>
+<button class="btn btn-purple" type="button" onclick="resetBooking()">फॉर्म साफ करें</button>
+</div>
+</form>
+</div>
+</section>
+
+<section id="cancel">
+<div class="panel danger">
+<h2 class="heading">बुकिंग कैंसिल करें</h2>
+<p class="note">बुकिंग रद्द करने के लिए नीचे अपनी जानकारी भरकर WhatsApp पर भेजें।</p>
+<div class="form-grid">
+<div class="field">
+<label>आपका नाम *</label>
+<input id="cancelName" placeholder="अपना नाम">
+</div>
+<div class="field">
+<label>मोबाइल नंबर *</label>
+<input id="cancelPhone" type="tel" placeholder="मोबाइल नंबर">
+</div>
+<div class="field full">
+<label>कैंसिल करने का कारण</label>
+<textarea id="cancelReason" placeholder="कैंसिल करने का कारण लिखें"></textarea>
+</div>
+</div>
+<button class="btn" style="background:#d94343;color:white;margin-top:12px" onclick="sendCancellation()">WhatsApp पर कैंसिलेशन भेजें</button>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="heading">हमसे संपर्क करें</h2>
+<p><strong>ALAM ROYAL TENT HOUSE</strong></p>
+<p>📍 Gaura Pipra Semrahna, Mihipurwa, Bahraich, Uttar Pradesh</p>
+<p>📞 +91 7043551103</p>
+<a class="btn btn-green" href="https://wa.me/917043551103">WhatsApp पर संपर्क करें</a>
+</section>
+
+<footer>
+© <span id="year"></span> ALAM ROYAL TENT HOUSE. All Rights Reserved.
+</footer>
+
 <script>
 const categories=[
-{name:"1. Tent & Shamiana",items:["बड़ा शामियाना","छोटा शामियाना","वाटरप्रूफ टेंट","सफेद टेंट कपड़ा","रंगीन टेंट कपड़ा","कनात","साइड पर्दे","टेंट पोल","लोहे के पाइप","बांस","रस्सी","खूंटा","टेंट गेट","VIP एंट्री गेट","मंडप टेंट","स्टेज कवर","स्टेज बैकड्रॉप","डेकोरेशन कपड़ा","तिरपाल","टेंट फ्रेम","क्लिप","एंट्री डेकोरेशन"]},
-{name:"2. Chair & Table",items:["प्लास्टिक कुर्सी","VIP कुर्सी","लोहे की कुर्सी","रॉयल कुर्सी","फोल्डिंग कुर्सी","बच्चों की कुर्सी","सोफा सेट","सिंगल सोफा","रॉयल सोफा","गोल टेबल","चौकोर टेबल","लंबी टेबल","छोटी टेबल","डाइनिंग टेबल","बुफे टेबल","VIP टेबल","स्टेज चेयर","टेबल कवर","कुर्सी कवर","रिबन कवर","सोफा कवर"]},
-{name:"3. Carpet & Bedding",items:["रेड कारपेट","ग्रीन कारपेट","डिजाइनर कारपेट","साधारण कारपेट","स्टेज कारपेट","वेलवेट कारपेट","दरी","फ्लोर मैट","मैटिंग","गद्दा","तकिया","तकिया कवर","चादर","बेडशीट","कंबल","रजाई","चारपाई","बेड","बैठने की गद्दी","सोफा कवर","बिस्तर सेट"]},
-{name:"4. DJ & Sound",items:["DJ सेट","DJ कंट्रोलर","बड़ा स्पीकर","छोटा स्पीकर","बेस स्पीकर","साउंड सिस्टम","मिक्सर","एम्पलीफायर","वायरलेस माइक","हैंड माइक","माइक स्टैंड","स्पीकर स्टैंड","स्टेज मॉनिटर","म्यूजिक सिस्टम","साउंड वायर","ऑडियो केबल","कनेक्टर","DJ रैक","साउंड पैनल"]},
-{name:"5. Light & Generator",items:["बड़ा जनरेटर","छोटा जनरेटर","LED लाइट","पार लाइट","झालर लाइट","सीरियल लाइट","झूमर लाइट","फोकस लाइट","स्टेज लाइट","कलर लाइट","फ्लड लाइट","डेकोरेशन लाइट","बल्ब","होल्डर","लाइट स्टैंड","बिजली तार","एक्सटेंशन बोर्ड","स्विच बोर्ड","डिस्ट्रीब्यूशन बॉक्स"]},
-{name:"6. Bartan & Kitchen",items:["बड़ी देग","छोटी देग","बड़ा भगोना","छोटा भगोना","पतीला","कड़ाही","तवा","प्रेशर कुकर","चावल बनाने का बर्तन","दाल बनाने का बर्तन","पानी की बाल्टी","पानी का जग","पानी का ड्रम","गिलास","प्लेट","थाली","कटोरी","चम्मच","सर्विंग चम्मच","कांटा","ट्रे","सर्विंग ट्रे","कप","सॉसर","चाय की केतली","कलछी","झारा","चिमटा","चाकू","चॉपिंग बोर्ड","खाना रखने का कंटेनर","सर्विंग बर्तन","गैस चूल्हा","बड़ा गैस चूल्हा","सर्विंग काउंटर"]},
-{name:"7. Fan, Cooler & Air",items:["सीलिंग फैन","स्टैंड फैन","टेबल फैन","वॉल फैन","बड़ा एयर कूलर","छोटा एयर कूलर","डेजर्ट कूलर","एयर कूलर","एग्जॉस्ट फैन","ब्लोअर","कूलर स्टैंड","फैन स्टैंड","AC","AC स्टैंड","एयर डक्ट","कूलर पाइप","एक्सटेंशन वायर","इलेक्ट्रिक बोर्ड"]}
+{
+name:"1. Tent & Shamiana",
+items:["बड़ा शामियाना","छोटा शामियाना","वाटरप्रूफ टेंट","सफेद टेंट कपड़ा","रंगीन टेंट कपड़ा","कनात","साइड पर्दे","टेंट पोल","लोहे के पाइप","बांस","रस्सी","खूंटा","टेंट गेट","VIP एंट्री गेट","मंडप टेंट","स्टेज कवर","स्टेज बैकड्रॉप","डेकोरेशन कपड़ा","तिरपाल","टेंट फ्रेम","क्लिप","एंट्री डेकोरेशन"]
+},
+{
+name:"2. Chair & Table",
+items:["प्लास्टिक कुर्सी","VIP कुर्सी","लोहे की कुर्सी","रॉयल कुर्सी","फोल्डिंग कुर्सी","बच्चों की कुर्सी","सोफा सेट","सिंगल सोफा","रॉयल सोफा","गोल टेबल","चौकोर टेबल","लंबी टेबल","छोटी टेबल","डाइनिंग टेबल","बुफे टेबल","VIP टेबल","स्टेज चेयर","टेबल कवर","कुर्सी कवर","रिबन कवर","सोफा कवर"]
+},
+{
+name:"3. Carpet & Bedding",
+items:["रेड कारपेट","ग्रीन कारपेट","डिजाइनर कारपेट","साधारण कारपेट","स्टेज कारपेट","वेलवेट कारपेट","दरी","फ्लोर मैट","मैटिंग","गद्दा","तकिया","तकिया कवर","चादर","बेडशीट","कंबल","रजाई","चारपाई","बेड","बैठने की गद्दी","सोफा कवर","बिस्तर सेट"]
+},
+{
+name:"4. DJ & Sound",
+items:["DJ सेट","DJ कंट्रोलर","बड़ा स्पीकर","छोटा स्पीकर","बेस स्पीकर","साउंड सिस्टम","मिक्सर","एम्पलीफायर","वायरलेस माइक","हैंड माइक","माइक स्टैंड","स्पीकर स्टैंड","स्टेज मॉनिटर","म्यूजिक सिस्टम","साउंड वायर","ऑडियो केबल","कनेक्टर","DJ रैक","साउंड पैनल"]
+},
+{
+name:"5. Light & Generator",
+items:["बड़ा जनरेटर","छोटा जनरेटर","LED लाइट","पार लाइट","झालर लाइट","सीरियल लाइट","झूमर लाइट","फोकस लाइट","स्टेज लाइट","कलर लाइट","फ्लड लाइट","डेकोरेशन लाइट","बल्ब","होल्डर","लाइट स्टैंड","बिजली तार","एक्सटेंशन बोर्ड","स्विच बोर्ड","डिस्ट्रीब्यूशन बॉक्स"]
+},
+{
+name:"6. Bartan & Kitchen",
+items:["बड़ी देग","छोटी देग","बड़ा भगोना","छोटा भगोना","पतीला","कड़ाही","तवा","प्रेशर कुकर","चावल बनाने का बर्तन","दाल बनाने का बर्तन","पानी की बाल्टी","पानी का जग","पानी का ड्रम","गिलास","प्लेट","थाली","कटोरी","चम्मच","सर्विंग चम्मच","कांटा","ट्रे","सर्विंग ट्रे","कप","सॉसर","चाय की केतली","कलछी","झारा","चिमटा","चाकू","चॉपिंग बोर्ड","खाना रखने का कंटेनर","सर्विंग बर्तन","गैस चूल्हा","बड़ा गैस चूल्हा","सर्विंग काउंटर"]
+},
+{
+name:"7. Fan, Cooler & Air",
+items:["सीलिंग फैन","स्टैंड फैन","टेबल फैन","वॉल फैन","बड़ा एयर कूलर","छोटा एयर कूलर","डेजर्ट कूलर","एयर कूलर","एग्जॉस्ट फैन","ब्लोअर","कूलर स्टैंड","फैन स्टैंड","AC","AC स्टैंड","एयर डक्ट","कूलर पाइप","एक्सटेंशन वायर","इलेक्ट्रिक बोर्ड"]
+}
 ];
+
 function loadInventory(){
-const inventory=document.getElementById("inventory");inventory.innerHTML="";
-categories.forEach((cat,i)=>{
-const box=document.createElement("details");box.className="inventory-category";if(i===0)box.open=true;
-const heading=document.createElement("summary");heading.textContent=cat.name;box.appendChild(heading);
-const grid=document.createElement("div");grid.className="item-grid";
-cat.items.forEach((item,j)=>{
-const row=document.createElement("div");row.className="item-row";
-const check=document.createElement("input");check.type="checkbox";check.id="alam_"+i+"_"+j;
-const label=document.createElement("label");label.htmlFor=check.id;label.textContent=item;
-const qty=document.createElement("input");qty.type="number";qty.min="1";qty.step="1";qty.value="1";qty.disabled=true;qty.placeholder="पीस";
-check.addEventListener("change",()=>{qty.disabled=!check.checked;if(check.checked&&Number(qty.value)<1)qty.value=1;updateSelection()});
-qty.addEventListener("input",updateSelection);row.append(check,label,qty);grid.appendChild(row);
+const inventory=document.getElementById("inventory");
+inventory.innerHTML="";
+categories.forEach((category,index)=>{
+const details=document.createElement("details");
+details.className="inventory-category";
+if(index===0)details.open=true;
+const summary=document.createElement("summary");
+summary.textContent=category.name+" ("+category.items.length+" सामान)";
+details.appendChild(summary);
+const grid=document.createElement("div");
+grid.className="item-grid";
+
+category.items.forEach((item,itemIndex)=>{
+const row=document.createElement("label");
+row.className="item-row";
+const checkbox=document.createElement("input");
+checkbox.type="checkbox";
+checkbox.className="item-check";
+checkbox.dataset.category=category.name;
+checkbox.dataset.item=item;
+const name=document.createElement("span");
+name.textContent=item;
+const quantity=document.createElement("input");
+quantity.type="number";
+quantity.min="1";
+quantity.value="1";
+quantity.placeholder="मात्रा";
+quantity.disabled=true;
+quantity.className="item-quantity";
+quantity.setAttribute("aria-label",item+" की मात्रा");
+
+checkbox.addEventListener("change",()=>{
+quantity.disabled=!checkbox.checked;
+if(!checkbox.checked)quantity.value="1";
+updateSelection();
 });
-box.appendChild(grid);inventory.appendChild(box);
-});updateSelection();
+quantity.addEventListener("input",updateSelection);
+
+row.appendChild(checkbox);
+row.appendChild(name);
+row.appendChild(quantity);
+grid.appendChild(row);
+});
+details.appendChild(grid);
+inventory.appendChild(details);
+});
 }
+
 function getSelectedItems(){
-const selected=[];
-document.querySelectorAll(".inventory-category").forEach(cat=>{
-const category=cat.querySelector("summary").textContent;
-cat.querySelectorAll(".item-row").forEach(row=>{
-const check=row.querySelector('input[type="checkbox"]'),qty=row.querySelector('input[type="number"]');
-if(check.checked)selected.push({category,item:row.querySelector("label").textContent,quantity:Math.max(1,parseInt(qty.value)||1)});
+const result=[];
+document.querySelectorAll(".item-check:checked").forEach(check=>{
+const row=check.closest(".item-row");
+const quantity=Math.max(1,parseInt(row.querySelector(".item-quantity").value)||1);
+result.push({
+category:check.dataset.category,
+item:check.dataset.item,
+quantity:quantity
 });
-});return selected;
+});
+return result;
 }
+
 function updateSelection(){
-const selected=getSelectedItems(),list=document.getElementById("selectedList");
-const totalQty=selected.reduce((s,i)=>s+i.quantity,0);
-document.getElementById("selectedTypes").textContent=selected.length+" सामान चुना";
-document.getElementById("totalCount").textContent="कुल सामान: "+selected.length+" | कुल मात्रा: "+totalQty;
-list.innerHTML="";
-if(!selected.length){list.innerHTML='<p class="empty">अभी कोई सामान नहीं चुना गया है।</p>';return}
-selected.forEach(i=>{const line=document.createElement("div");line.textContent=i.category+" — "+i.item+" : "+i.quantity+" पीस";list.appendChild(line)});
+const items=getSelectedItems();
+const list=document.getElementById("selectedList");
+const total=document.getElementById("totalCount");
+if(items.length===0){
+list.textContent="अभी कोई सामान नहीं चुना गया है।";
+}else{
+list.textContent=items.map(x=>"• "+x.item+" - "+x.quantity+" पीस").join("\n");
 }
+total.textContent=items.reduce((sum,x)=>sum+x.quantity,0);
+}
+
 function sendBooking(){
-const name=document.getElementById("customerName").value.trim(),phone=document.getElementById("customerPhone").value.trim(),date=document.getElementById("eventDate").value,time=document.getElementById("eventTime").value,address=document.getElementById("eventAddress").value.trim(),selected=getSelectedItems();
-if(!name||!phone||!date||!address){alert("कृपया नाम, मोबाइल नंबर, तारीख और पता भरें।");return}
-if(!/^[0-9+\-\s]{8,15}$/.test(phone)){alert("कृपया सही मोबाइल नंबर लिखें।");return}
-if(!selected.length){alert("कृपया कम से कम एक सामान चुनें।");return}
-const price=document.getElementById("totalPrice").value||"अभी तय नहीं",advance=document.getElementById("advance").value||"अभी तय नहीं",extra=document.getElementById("extraInfo").value.trim()||"कोई नहीं";
-let msg="*ALAM ROYAL TENT HOUSE - BOOKING REQUEST*\n\n*नाम:* "+name+"\n*मोबाइल:* "+phone+"\n*तारीख:* "+date+"\n*समय:* "+(time||"नहीं बताया")+"\n*पता:* "+address+"\n\n*चुना हुआ सामान:*\n";
-selected.forEach(i=>msg+="• "+i.category+" - "+i.item+" : "+i.quantity+" पीस\n");
-msg+="\n*कुल सामान:* "+selected.length+"\n*कुल मात्रा:* "+selected.reduce((s,i)=>s+i.quantity,0)+"\n*किराया:* ₹"+price+"\n*एडवांस:* ₹"+advance+"\n*अतिरिक्त जानकारी:* "+extra+"\n\nकृपया बुकिंग की उपलब्धता और पुष्टि बताएं।";
-window.open("https://wa.me/917043551103?text="+encodeURIComponent(msg),"_blank");
+const name=document.getElementById("customerName").value.trim();
+const phone=document.getElementById("customerPhone").value.trim();
+const date=document.getElementById("eventDate").value;
+const time=document.getElementById("eventTime").value;
+const address=document.getElementById("eventAddress").value.trim();
+const custom=document.getElementById("customItems").value.trim();
+const price=document.getElementById("totalPrice").value;
+const advance=document.getElementById("advance").value;
+const extra=document.getElementById("extraInfo").value.trim();
+const items=getSelectedItems();
+
+if(!name||!phone||!date||!address){
+alert("कृपया नाम, मोबाइल नंबर, तारीख और पता भरें।");
+return;
 }
+if(!/^[0-9+\-\s]{8,15}$/.test(phone)){
+alert("कृपया सही मोबाइल नंबर लिखें।");
+return;
+}
+if(items.length===0&&!custom){
+alert("कृपया सामान चुनें या अपना सामान खुद लिखें।");
+return;
+}
+
+let message="*ALAM ROYAL TENT HOUSE - NEW BOOKING*\n\n";
+message+="*ग्राहक का नाम:* "+name+"\n";
+message+="*मोबाइल नंबर:* "+phone+"\n";
+message+="*कार्यक्रम की तारीख:* "+date+"\n";
+message+="*कार्यक्रम का समय:* "+(time||"नहीं बताया")+"\n";
+message+="*कार्यक्रम का पता:* "+address+"\n\n";
+
+if(items.length){
+message+="*चुना हुआ सामान:*\n";
+let lastCategory="";
+items.forEach(x=>{
+if(lastCategory!==x.category){
+message+="\n"+x.category+"\n";
+lastCategory=x.category;
+}
+message+="• "+x.item+" - "+x.quantity+" पीस\n";
+});
+}
+
+if(custom){
+message+="\n*अपना लिखा हुआ सामान:*\n"+custom+"\n";
+}
+message+="\n*कुल चुनी गई मात्रा:* "+items.reduce((sum,x)=>sum+x.quantity,0)+"\n";
+message+="*कुल अनुमानित कीमत:* "+(price||"नहीं बताई")+" रुपये\n";
+message+="*एडवांस राशि:* "+(advance||"नहीं बताई")+" रुपये\n";
+message+="*अन्य जानकारी:* "+(extra||"कोई नहीं")+"\n";
+message+="\nकृपया मेरी बुकिंग की पुष्टि करें।";
+
+window.open("https://wa.me/917043551103?text="+encodeURIComponent(message),"_blank");
+}
+
 function resetBooking(){
-if(!confirm("क्या आप पूरी बुकिंग जानकारी साफ करना चाहते हैं?"))return;
-document.querySelectorAll("#booking input,#booking textarea").forEach(el=>{if(el.type==="checkbox")el.checked=false;else el.value=""});
-document.querySelectorAll(".item-row input[type=number]").forEach(el=>{el.value="1";el.disabled=true});
+if(!confirm("क्या आप पूरा बुकिंग फॉर्म साफ करना चाहते हैं?"))return;
+document.getElementById("bookingForm").reset();
+document.querySelectorAll(".item-check").forEach(check=>{
+check.checked=false;
+});
+document.querySelectorAll(".item-quantity").forEach(input=>{
+input.value="1";
+input.disabled=true;
+});
 updateSelection();
 }
+
 function sendCancellation(){
-const name=document.getElementById("cancelName").value.trim(),phone=document.getElementById("cancelPhone").value.trim(),reason=document.getElementById("cancelReason").value.trim();
-if(!name||!phone){alert("कृपया नाम और मोबाइल नंबर भरें।");return}
-if(!/^[0-9+\-\s]{8,15}$/.test(phone)){alert("कृपया सही मोबाइल नंबर लिखें।");return}
-const msg="*ALAM ROYAL TENT HOUSE - CANCELLATION REQUEST*\n\n*नाम:* "+name+"\n*मोबाइल नंबर:* "+phone+"\n*रद्द 
+const name=document.getElementById("cancelName").value.trim();
+const phone=document.getElementById("cancelPhone").value.trim();
+const reason=document.getElementById("cancelReason").value.trim();
+
+if(!name||!phone){
+alert("कृपया अपना नाम और मोबाइल नंबर भरें।");
+return;
+}
+if(!/^[0-9+\-\s]{8,15}$/.test(phone)){
+alert("कृपया सही मोबाइल नंबर लिखें।");
+return;
+}
+
+let message="*ALAM ROYAL TENT HOUSE - CANCELLATION REQUEST*\n\n";
+message+="*नाम:* "+name+"\n";
+message+="*मोबाइल नंबर:* "+phone+"\n";
+message+="*रद्द करने का कारण:* "+(reason||"नहीं बताया")+"\n\n";
+message+="कृपया मेरी बुकिंग कैंसिल करने की जानकारी दें।";
+
+window.open("https://wa.me/917043551103?text="+encodeURIComponent(message),"_blank");
+}
+
+document.getElementById("year").textContent=new Date().getFullYear();
+loadInventory();
+updateSelection();
+</script>
+</body>
+</html>
