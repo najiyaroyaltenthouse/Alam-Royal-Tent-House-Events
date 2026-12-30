@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
@@ -6,80 +7,65 @@
 <title>ALAM ROYAL TENT HOUSE</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--gold:#f2c96d;--purple:#54266f;--panel:#17152b;--border:#70508a;--green:#25d366}
-body{font-family:Arial,sans-serif;background:#091326;color:#fff4e5;line-height:1.5}
-header{background:#17152b;border-bottom:2px solid var(--gold);padding:13px}
+:root{--gold:#d9b75e;--purple:#43265e;--panel:#151229;--border:#b89645;--green:#16b957}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,serif;background:#08091b;color:#eee8d8;line-height:1.5}
+header{background:#08091b;border-bottom:1px solid var(--gold);padding:13px;box-shadow:0 5px 20px #0009}
 nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.logo{font-size:20px;font-weight:bold;color:var(--gold)}
-.logo small{display:block;font-size:10px;color:white}
-nav a{color:white;text-decoration:none;font-size:13px;margin:5px}
-.hero{padding:40px 15px;text-align:center;background:linear-gradient(#091326d9,#091326ed),url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=80') center/cover}
-.hero h1{color:var(--gold);font-size:27px;margin-bottom:10px}
-.hero p{max-width:650px;margin:0 auto 15px}
-.btn{display:inline-block;border:0;border-radius:8px;padding:11px 16px;background:var(--gold);color:#17152b;font-weight:bold;text-decoration:none;cursor:pointer;margin:4px}
-.whatsapp{background:var(--green);color:#05240f}
+.logo{font-size:17px;font-weight:bold;color:var(--gold);letter-spacing:.5px}
+.logo small{display:block;font-size:9px;color:#d8d0bb;letter-spacing:1px}
+nav a{color:#eee8d8;text-decoration:none;font-size:12px;margin:5px;padding:6px 8px;border-radius:5px;transition:.2s}
+nav a:hover{color:var(--gold);background:#ffffff10}
+
+/* ROYAL AR GIF LOGO */
+.royal-logo{width:100%;max-width:550px;margin:0 auto 18px;border:1px solid var(--gold);border-radius:5px;overflow:hidden;background:#050505;box-shadow:0 0 22px #d9a83c44}
+.royal-logo img{display:block;width:100%;height:auto;max-height:290px;object-fit:contain}
+
+.hero{padding:25px 15px 40px;text-align:center;background:linear-gradient(#08091be8,#08091bf0),url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=80') center/cover;border-bottom:1px solid var(--gold)}
+.hero h1{color:var(--gold);font-size:27px;margin-bottom:10px;text-shadow:0 3px 15px #000;letter-spacing:1px}
+.hero p{max-width:650px;margin:0 auto 15px;color:#e4ddcc}
+.btn{display:inline-block;border:1px solid #f3d98d;border-radius:3px;padding:10px 17px;background:linear-gradient(135deg,#f2d98c,#c49b43);color:#171126;font-weight:bold;text-decoration:none;cursor:pointer;margin:4px;box-shadow:0 4px 12px #0006;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px #0008}
+.whatsapp{background:linear-gradient(135deg,#20cf65,#079b43);border:1px solid #4cf28b;color:white}
 .container{max-width:950px;margin:auto;padding:16px 12px}
-.heading{text-align:center;color:var(--gold);font-size:22px;margin:12px 0 17px}
+.heading{text-align:center;color:var(--gold);font-size:22px;margin:12px 0 17px;text-shadow:0 2px 12px #d4aa5833}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
-.stat,.card,.panel{background:var(--panel);border:1px solid var(--border);border-radius:11px;padding:12px}
+.stat,.card,.panel{background:linear-gradient(145deg,#19152d,#100f22);border:1px solid #8c713c;border-radius:5px;padding:12px;box-shadow:0 5px 15px #0006}
 .stat{text-align:center;color:var(--gold);font-weight:bold}
 .services{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
-.service img{width:100%;height:100px;object-fit:cover;border-radius:8px}
+.service{overflow:hidden;transition:.2s}
+.service:hover{border-color:var(--gold);transform:translateY(-2px)}
+.service img{width:100%;height:100px;object-fit:cover;border-radius:3px;border:1px solid #8c713c}
 .service h3{color:var(--gold);font-size:14px;margin-top:6px}
 .panel{margin:13px 0;padding:13px}
 .panel h2{color:var(--gold);font-size:18px;margin-bottom:10px}
-label{display:block;font-size:13px;margin:9px 0 4px;color:#f5d995}
-input,textarea,select{width:100%;padding:10px;border-radius:7px;border:1px solid var(--border);background:#0c1930;color:white;font-size:14px}
+label{display:block;font-size:13px;margin:9px 0 4px;color:#d9bd78}
+input,textarea,select{width:100%;padding:10px;border-radius:3px;border:1px solid #725c39;background:#0b0d20;color:white;font-size:14px;outline:none}
+input:focus,textarea:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 2px #d9b75e22}
 input[type=checkbox]{width:19px;height:19px;accent-color:var(--gold)}
-input[type=file]{background:#17152b}
+input[type=file]{background:#151229}
 textarea{min-height:75px;resize:vertical}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.category{border:1px solid var(--border);border-radius:9px;margin:9px 0;overflow:hidden;background:#101b32}
-.category summary{background:#29203e;color:var(--gold);padding:12px;font-weight:bold;cursor:pointer}
-.items{padding:8px}
+.category{border:1px solid #8f713b;border-radius:5px;margin:9px 0;overflow:hidden;background:#100f22;box-shadow:0 3px 12px #0005}
+.category summary{background:linear-gradient(110deg,#38204f,#211a38);color:#e4c36f;padding:12px;font-weight:bold;cursor:pointer;border-bottom:1px solid #80683e}
+.category[open] summary{background:linear-gradient(110deg,#593477,#352044);color:#f3d98c}
+.items{padding:8px;background:#100f22}
 .item{display:flex;align-items:center;gap:8px;padding:7px 2px;border-bottom:1px solid #ffffff18;font-size:13px}
-.item span{flex:1}
-.qty{width:65px;padding:7px;text-align:center}
+.item:last-child{border-bottom:0}
+.item span{flex:1;color:#eee8d8}
+.qty{width:65px;padding:7px;text-align:center;border:1px solid #8c713c}
 .item .qty:disabled{opacity:.3}
 .total{color:var(--gold);font-size:17px;font-weight:bold;margin-top:9px}
-
-/* Compact Google Pay and PhonePe */
-.payment-box{
-background:#000;
-border:1px solid #333;
-border-radius:9px;
-padding:8px;
-margin:10px auto;
-text-align:center;
-max-width:320px;
-}
-.payment-box h2{color:#fff;font-size:14px;margin-bottom:5px}
-.pay-apps{
-display:flex;
-justify-content:center;
-align-items:center;
-gap:7px;
-margin:6px auto;
-}
-.pay-app{
-background:#fff;
-color:#222;
-padding:5px 8px;
-border-radius:6px;
-font-size:12px;
-font-weight:bold;
-width:105px;
-display:flex;
-align-items:center;
-justify-content:center;
-gap:4px;
-}
+.payment-box{background:linear-gradient(145deg,#19152d,#0b0d20);border:1px solid var(--gold);border-radius:5px;padding:8px;margin:10px auto;text-align:center;max-width:320px}
+.payment-box h2{color:var(--gold);font-size:14px;margin-bottom:5px}
+.pay-apps{display:flex;justify-content:center;align-items:center;gap:7px;margin:6px auto}
+.pay-app{background:#fff;color:#222;padding:5px 8px;border-radius:4px;font-size:12px;font-weight:bold;width:105px;display:flex;align-items:center;justify-content:center;gap:4px}
 .pay-app.phonepe{color:#54266f}
 .pay-number{font-size:15px;color:var(--gold);font-weight:bold;padding:4px}
-.copy-btn{background:#fff;color:#222;border:1px solid #aaa;border-radius:5px;padding:5px 9px;font-size:11px;cursor:pointer}
-.preview{display:none;width:100%;max-height:260px;object-fit:contain;background:#080e1a;border:1px solid var(--border);border-radius:9px;margin-top:10px}
-.warning{background:#2b171d;border:2px solid var(--gold);border-radius:10px;padding:12px;margin:12px 0}
-footer{text-align:center;padding:22px 10px;background:#17152b;border-top:1px solid var(--gold);margin-top:20px}
+.copy-btn{background:#fff;color:#222;border:1px solid #aaa;border-radius:4px;padding:5px 9px;font-size:11px;cursor:pointer}
+.preview{display:none;width:100%;max-height:260px;object-fit:contain;background:#080e1a;border:1px solid var(--border);border-radius:5px;margin-top:10px}
+.warning{background:linear-gradient(120deg,#281b2b,#191329);border:1px solid var(--gold);border-radius:5px;padding:12px;margin:12px 0;color:#f1dcae}
+footer{text-align:center;padding:22px 10px;background:#08091b;border-top:1px solid var(--gold);margin-top:20px}
 footer b{color:var(--gold)}
 @media(max-width:550px){
 .grid{grid-template-columns:1fr}
@@ -89,6 +75,8 @@ footer b{color:var(--gold)}
 nav{justify-content:center}
 .pay-app{font-size:11px;padding:5px;width:95px}
 .payment-box{max-width:280px}
+.royal-logo{max-width:100%}
+.royal-logo img{max-height:230px}
 }
 </style>
 </head>
@@ -108,6 +96,9 @@ nav{justify-content:center}
 </header>
 
 <section class="hero" id="home">
+<div class="royal-logo">
+<img src="1000834034.gif" alt="ALAM ROYAL TENT HOUSE AR Logo">
+</div>
 <h1>🎉 ALAM ROYAL TENT HOUSE 👑</h1>
 <p>शादी, पार्टी और हर खास मौके के लिए टेंट, सजावट, कुर्सी, टेबल, बर्तन, DJ और सभी सामान उपलब्ध।</p>
 <a class="btn" href="#booking">📋 BOOK NOW</a>
@@ -154,25 +145,12 @@ nav{justify-content:center}
 <section id="booking">
 <h2 class="heading">📋 ऑनलाइन बुकिंग फॉर्म</h2>
 <form class="panel" id="bookingForm">
-
 <h2>👤 ग्राहक की जानकारी</h2>
 <div class="grid">
-<div>
-<label>पूरा नाम *</label>
-<input id="customerName" required placeholder="अपना नाम लिखें">
-</div>
-<div>
-<label>मोबाइल नंबर *</label>
-<input id="customerPhone" required type="tel" placeholder="मोबाइल नंबर">
-</div>
-<div>
-<label>कार्यक्रम की तारीख *</label>
-<input id="eventDate" required type="date">
-</div>
-<div>
-<label>समय</label>
-<input id="eventTime" type="time">
-</div>
+<div><label>पूरा नाम *</label><input id="customerName" required placeholder="अपना नाम लिखें"></div>
+<div><label>मोबाइल नंबर *</label><input id="customerPhone" required type="tel" placeholder="मोबाइल नंबर"></div>
+<div><label>कार्यक्रम की तारीख *</label><input id="eventDate" required type="date"></div>
+<div><label>समय</label><input id="eventTime" type="time"></div>
 </div>
 
 <label>पूरा पता *</label>
@@ -181,12 +159,7 @@ nav{justify-content:center}
 <label>कार्यक्रम का प्रकार *</label>
 <select id="eventType" required>
 <option value="">कार्यक्रम चुनें</option>
-<option>शादी</option>
-<option>रिसेप्शन</option>
-<option>तिलक</option>
-<option>जन्मदिन</option>
-<option>पार्टी</option>
-<option>अन्य</option>
+<option>शादी</option><option>रिसेप्शन</option><option>तिलक</option><option>जन्मदिन</option><option>पार्टी</option><option>अन्य</option>
 </select>
 
 <h2 style="margin-top:18px">🎪 सामान चुनें</h2>
@@ -198,14 +171,8 @@ nav{justify-content:center}
 
 <h2 style="margin-top:18px">💰 पेमेंट जानकारी</h2>
 <div class="grid">
-<div>
-<label>कुल कीमत (₹) *</label>
-<input id="totalPrice" type="number" min="0" required placeholder="कुल कीमत">
-</div>
-<div>
-<label>एडवांस (₹)</label>
-<input id="advance" type="number" min="0" value="0" placeholder="एडवांस">
-</div>
+<div><label>कुल कीमत (₹) *</label><input id="totalPrice" type="number" min="0" required placeholder="कुल कीमत"></div>
+<div><label>एडवांस (₹)</label><input id="advance" type="number" min="0" value="0" placeholder="एडवांस"></div>
 </div>
 
 <div class="payment-box">
@@ -223,10 +190,7 @@ nav{justify-content:center}
 <input type="file" id="paymentScreenshot" accept="image/*">
 <img id="imagePreview" class="preview" alt="Payment screenshot preview">
 
-<div class="warning">
-⚠️ बुकिंग भेजने से पहले अपना नाम, मोबाइल नंबर, तारीख और सामान जांच लें।
-</div>
-
+<div class="warning">⚠️ बुकिंग भेजने से पहले अपना नाम, मोबाइल नंबर, तारीख और सामान जांच लें।</div>
 <button class="btn whatsapp" type="submit" style="width:100%;font-size:16px">📲 WhatsApp पर बुकिंग भेजें</button>
 </form>
 </section>
@@ -234,9 +198,7 @@ nav{justify-content:center}
 <section id="cancel">
 <h2 class="heading">❌ बुकिंग कैंसिल करें</h2>
 <div class="panel">
-<div class="warning">
-⚠️ <b>महत्वपूर्ण सूचना:</b> बुकिंग कैंसिल करने पर जमा किया गया एडवांस पेमेंट वापस नहीं मिलेगा।
-</div>
+<div class="warning">⚠️ <b>महत्वपूर्ण सूचना:</b> बुकिंग कैंसिल करने पर जमा किया गया एडवांस पेमेंट वापस नहीं मिलेगा।</div>
 <label>आपका नाम *</label>
 <input id="cancelName" placeholder="अपना नाम">
 <label>मोबाइल नंबर *</label>
@@ -279,29 +241,23 @@ const categories = [
 ];
 
 const inventory=document.getElementById("inventory");
-
 categories.forEach(cat=>{
 let details=document.createElement("details");
 details.className="category";
 let summary=document.createElement("summary");
 summary.textContent=cat.name;
 details.appendChild(summary);
-
 let itemsDiv=document.createElement("div");
 itemsDiv.className="items";
-
 cat.items.forEach(item=>{
 let row=document.createElement("div");
 row.className="item";
-
 let check=document.createElement("input");
 check.type="checkbox";
 check.className="item-check";
 check.dataset.name=item;
-
 let name=document.createElement("span");
 name.textContent=item;
-
 let qty=document.createElement("input");
 qty.type="number";
 qty.min="1";
@@ -309,16 +265,13 @@ qty.value="1";
 qty.disabled=true;
 qty.className="qty";
 qty.setAttribute("aria-label",item+" की संख्या");
-
 check.addEventListener("change",()=>{
 qty.disabled=!check.checked;
 if(!check.checked)qty.value="1";
 });
-
 row.append(check,name,qty);
 itemsDiv.appendChild(row);
 });
-
 details.appendChild(itemsDiv);
 inventory.appendChild(details);
 });
@@ -333,7 +286,6 @@ alert("मोबाइल नंबर कॉपी हो गया!");
 fallbackCopy(number);
 }
 }
-
 function fallbackCopy(number){
 const temp=document.createElement("textarea");
 temp.value=number;
@@ -370,7 +322,6 @@ return selected;
 
 document.getElementById("bookingForm").addEventListener("submit",async function(e){
 e.preventDefault();
-
 const name=document.getElementById("customerName").value.trim();
 const phone=document.getElementById("customerPhone").value.trim();
 const date=document.getElementById("eventDate").value;
@@ -386,13 +337,11 @@ if(advance>total){
 alert("एडवांस की रकम कुल कीमत से ज्यादा नहीं हो सकती।");
 return;
 }
-
 const items=getSelectedItems();
 if(items.length===0&&!custom){
 alert("कृपया कम से कम एक सामान चुनें या दूसरा सामान लिखें।");
 return;
 }
-
 let message=
 "👑 *ALAM ROYAL TENT HOUSE - नई बुकिंग*%0A"+
 "━━━━━━━━━━━━━━━━%0A"+
@@ -414,7 +363,6 @@ encodeURIComponent(items.join("\n")||"कोई सामान नहीं")+
 "कृपया मेरी बुकिंग की पुष्टि करें।";
 
 const whatsappUrl="https://wa.me/917043551103?text="+message;
-
 if(screenshot&&navigator.share&&navigator.canShare){
 try{
 const file=new File([screenshot],screenshot.name,{type:screenshot.type});
@@ -430,7 +378,6 @@ return;
 if(err.name==="AbortError")return;
 }
 }
-
 window.open(whatsappUrl,"_blank");
 if(screenshot){
 alert("WhatsApp खुलने के बाद पेमेंट स्क्रीनशॉट भी अटैच कर दें।");
@@ -442,12 +389,10 @@ const name=document.getElementById("cancelName").value.trim();
 const phone=document.getElementById("cancelPhone").value.trim();
 const date=document.getElementById("cancelDate").value;
 const reason=document.getElementById("cancelReason").value.trim();
-
 if(!name||!phone||!date){
 alert("कृपया नाम, मोबाइल नंबर और बुकिंग की तारीख भरें।");
 return;
 }
-
 const message=
 "❌ *BOOKING CANCELLATION REQUEST*%0A"+
 "👤 नाम: "+encodeURIComponent(name)+
@@ -455,7 +400,6 @@ const message=
 "%0A📅 बुकिंग तारीख: "+encodeURIComponent(date)+
 "%0A📝 कारण: "+encodeURIComponent(reason||"कारण नहीं बताया")+
 "%0Aकृपया मेरी बुकिंग कैंसिल करने की पुष्टि करें।";
-
 window.open("https://wa.me/917043551103?text="+message,"_blank");
 }
 </script>
